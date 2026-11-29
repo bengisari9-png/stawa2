@@ -1,0 +1,593 @@
+{
+  "kvkkNotices": {
+    "student": {
+      "role": "student",
+      "title": "Öğrenci İçin KVKK Aydınlatma Metni",
+      "version": "taslak-v1.3-ogrenci",
+      "isDraft": true,
+      "updatedAt": "2026-11-29T00:30:00+03:00",
+      "sections": [
+        {
+          "key": "dataController",
+          "label": "1. Veri Sorumlusu",
+          "editable": true,
+          "isIncomplete": true,
+          "value": "[TAMAMLANACAK: Veri Sorumlusu Kurum / Okul / Şirket Unvanı, MERSİS/Vergi No ve Açık Adres]"
+        },
+        {
+          "key": "processedData",
+          "label": "2. İşlenen Kişisel Veriler",
+          "editable": true,
+          "isIncomplete": false,
+          "value": "Kimlik ve okul bilgileri (ad, soyad, okul adı, öğrenci numarası, sınıf düzeyi), giriş güvenliği verileri (tuzlanmış parola özeti, oturum bilgisi), çalışma programı, quiz ve deneme sınavı sonuçları, yanlış yapılan sorular, tekrar ve odak süresi kayıtları, hedef okul ve hedefler ile öğrencinin isteğe bağlı olarak yüklediği hedef fotoğrafları, KVKK aydınlatma ve rıza kayıtları. Hedef fotoğrafları yalnızca öğrencinin kendi hesabında görünür; kişilerin yüzünü içeren fotoğraf yüklenmemesi istenir."
+        },
+        {
+          "key": "purposes",
+          "label": "3. Kişisel Verilerin İşlenme Amaçları",
+          "editable": true,
+          "isIncomplete": false,
+          "value": "Öğrenci hesabının oluşturulması, ders/çalışma oturumlarının yönetilmesi, quiz sonuçlarının takip edilmesi, yetkili öğretmen eşleştirme kodu aracılığıyla yalnızca ilgili velinin bilgilendirilmesi ve isteğe bağlı açık rıza verilmesi halinde yapay zekâ destekli hata açıklaması ve konu anlatımı sunulması."
+        },
+        {
+          "key": "collectionMethod",
+          "label": "4. Toplama Yöntemi",
+          "editable": true,
+          "isIncomplete": false,
+          "value": "Kayıt ve giriş formları, çalışma ekranındaki quiz etkileşimleri ve tercih ayarları üzerinden elektronik ortamda otomatik olarak toplanmaktadır."
+        },
+        {
+          "key": "legalBasis",
+          "label": "5. Hukuki Sebep",
+          "editable": true,
+          "isIncomplete": true,
+          "value": "Taslak (hukuk danışmanı onayı bekliyor): Hesabın açılması, çalışma programı, test ve sınav sonuçlarının tutulması ve bağlı veliye bilgi verilmesi KVKK m.5/2(c) (hizmet sözleşmesinin kurulması ve ifası) kapsamındadır. Giriş ve güvenlik kayıtları m.5/2(ç) (hukuki yükümlülük) ve m.5/2(f) (meşru menfaat) kapsamında tutulur. Yapay zekâ özellikleri (Hatamı Açıkla, Konuyu Anlat, Asistan) ve kişiselleştirilmiş çalışma özeti yalnızca m.5/1 kapsamında açık rızaya dayanır; isteğe bağlıdır ve rıza Profil sayfasından her zaman geri alınabilir. 18 yaşından küçük öğrenciler için açık rıza veli tarafından verilmelidir. Verilerin yurt dışındaki hizmet sağlayıcılara (GroqCloud, ABD; barındırma hizmeti Render) aktarımı KVKK m.9 kapsamındadır. [TAMAMLANACAK: Hukuk danışmanı tarafından doğrulanmalı; m.9 için kullanılacak aktarım yolu (Kurul'a bildirilmiş standart sözleşme ya da arızi aktarım için açık rıza) ve 18 yaş altı için veli rızasının nasıl alınacağı]"
+        },
+        {
+          "key": "dataTransfer",
+          "label": "6. Veri Aktarımı",
+          "editable": true,
+          "isIncomplete": true,
+          "value": "Öğrenci çalışma bilgileri yalnızca tek kullanımlık öğretmen eşleştirme kodu ile bağlanan veli ile paylaşılır. Yapay zekâ özellikleri (Hatamı Açıkla, Konuyu Anlat, Asistan) yalnızca açık rıza verilirse kullanılır. Bu durumda yalnızca ders konusu, soru metni, seçilen cevap, doğru cevap ve sınıf düzeyi (asistanda öğrencinin yazdığı mesaj) yurt dışında bulunan bulut yapay zekâ hizmeti GroqCloud'a (Groq, Inc., ABD) iletilir; ad, soyad, okul, öğrenci numarası ve e-posta gönderilmez. Uygulamanın kendisi ve verileri Render (Render Services, Inc.) barındırma hizmetinde, Avrupa Birliği (Frankfurt) bölgesindeki sunucularda saklanır. Bilgisayara kurulan sürümde yapay zekâ yerel olarak (Ollama) da çalışabilir; bu durumda veri bilgisayardan çıkmaz. [TAMAMLANACAK: KVKK m.9 kapsamında yurt dışına aktarımın hukuki dayanağı (açık rıza / standart sözleşme / Kurul'a bildirim), Groq ve Render ile yapılacak veri işleme sözleşmeleri ve veri saklama süreleri]"
+        },
+        {
+          "key": "applicationInfo",
+          "label": "7. İlgili Kişinin Hakları ve Başvuru Bilgileri",
+          "editable": true,
+          "isIncomplete": true,
+          "value": "6698 sayılı KVKK’nın 11. maddesi kapsamındaki talepleriniz için: [TAMAMLANACAK: Başvuru E-posta Adresi, KEP Adresi ve Fiziki Posta Adresi]"
+        },
+        {
+          "key": "retention",
+          "label": "8. Saklama Süresi",
+          "editable": true,
+          "isIncomplete": true,
+          "value": "Kişisel veriler hesap açık olduğu sürece saklanır. Hesabın silinmesi istendiğinde veriler [TAMAMLANACAK: örn. 30 gün] içinde silinir ya da anonim hâle getirilir; yasal zorunluluk gereken kayıtlar ilgili süre boyunca tutulur. Yapay zekâ hizmetine gönderilen soru metinleri Stawa tarafından ayrıca saklanmaz; hizmet sağlayıcının (GroqCloud) saklama süresi: [TAMAMLANACAK: Groq veri işleme koşullarına göre doldurulacak]. Barındırma hizmeti günlük yedekleri: [TAMAMLANACAK]"
+        }
+      ]
+    },
+    "parent": {
+      "role": "parent",
+      "title": "Veli İçin KVKK Aydınlatma Metni",
+      "version": "taslak-v1.3-veli",
+      "isDraft": true,
+      "updatedAt": "2026-11-29T00:30:00+03:00",
+      "sections": [
+        {
+          "key": "dataController",
+          "label": "1. Veri Sorumlusu",
+          "editable": true,
+          "isIncomplete": true,
+          "value": "[TAMAMLANACAK: Veri Sorumlusu Kurum / Okul / Şirket Unvanı, MERSİS/Vergi No ve Açık Adres]"
+        },
+        {
+          "key": "processedData",
+          "label": "2. İşlenen Kişisel Veriler",
+          "editable": true,
+          "isIncomplete": false,
+          "value": "Veli kimlik ve iletişim bilgileri (ad, soyad, e-posta adresi), giriş güvenliği verileri (tuzlanmış parola özeti, oturum bilgisi), öğretmen eşleştirme kodu kaydı ve KVKK aydınlatma/rıza beyanı kayıtları."
+        },
+        {
+          "key": "purposes",
+          "label": "3. Kişisel Verilerin İşlenme Amaçları",
+          "editable": true,
+          "isIncomplete": false,
+          "value": "Veli hesabının oluşturulması, yetkili öğretmenin ürettiği tek kullanımlık kod ile yalnızca ilgili öğrenciyle güvenli bağlantı kurulması, bağlı öğrencinin çalışma programı ile gecikme/tamamlama bildirimlerinin görüntülenmesi."
+        },
+        {
+          "key": "collectionMethod",
+          "label": "4. Toplama Yöntemi",
+          "editable": true,
+          "isIncomplete": false,
+          "value": "Veli kayıt/giriş formları, eşleştirme kodu doğrulama ekranı ve tercih ayarları üzerinden elektronik ortamda toplanmaktadır."
+        },
+        {
+          "key": "legalBasis",
+          "label": "5. Hukuki Sebep",
+          "editable": true,
+          "isIncomplete": true,
+          "value": "Taslak (hukuk danışmanı onayı bekliyor): Veli hesabının açılması, öğretmen kodu ile öğrenciyle eşleştirme, program, bildirim ve haftalık raporların sunulması KVKK m.5/2(c) (hizmet sözleşmesinin kurulması ve ifası) kapsamındadır. Giriş ve güvenlik kayıtları m.5/2(ç) ve m.5/2(f) kapsamında tutulur. Velinin kişisel verileri yapay zekâ hizmetine gönderilmez. Barındırma hizmetinin (Render) yurt dışında olması nedeniyle aktarım KVKK m.9 kapsamındadır. [TAMAMLANACAK: Hukuk danışmanı tarafından doğrulanmalı; m.9 için kullanılacak aktarım yolu]"
+        },
+        {
+          "key": "dataTransfer",
+          "label": "6. Veri Aktarımı",
+          "editable": true,
+          "isIncomplete": true,
+          "value": "Veli hesabı yalnızca yetkili öğretmenin tek kullanımlık koduyla eşleştirilen öğrencinin kayıtlarına erişebilir. Uygulama ve verileri Render (Render Services, Inc.) barındırma hizmetinde, Avrupa Birliği (Frankfurt) bölgesindeki sunucularda saklanır. Velinin kişisel verileri yapay zekâ hizmetine gönderilmez. [TAMAMLANACAK: Barındırma hizmeti ile yapılacak veri işleme sözleşmesi, saklama süreleri; e-posta/SMS bildirim sağlayıcısı kullanılacaksa aktarılacak taraflar]"
+        },
+        {
+          "key": "applicationInfo",
+          "label": "7. İlgili Kişinin Hakları ve Başvuru Bilgileri",
+          "editable": true,
+          "isIncomplete": true,
+          "value": "6698 sayılı KVKK’nın 11. maddesi kapsamındaki talepleriniz için: [TAMAMLANACAK: Başvuru E-posta Adresi, KEP Adresi ve Fiziki Posta Adresi]"
+        },
+        {
+          "key": "retention",
+          "label": "8. Saklama Süresi",
+          "editable": true,
+          "isIncomplete": true,
+          "value": "Kişisel veriler hesap açık olduğu sürece saklanır. Hesabın silinmesi istendiğinde veriler [TAMAMLANACAK: örn. 30 gün] içinde silinir ya da anonim hâle getirilir; yasal zorunluluk gereken kayıtlar ilgili süre boyunca tutulur. Yapay zekâ hizmetine gönderilen soru metinleri Stawa tarafından ayrıca saklanmaz; hizmet sağlayıcının (GroqCloud) saklama süresi: [TAMAMLANACAK: Groq veri işleme koşullarına göre doldurulacak]. Barındırma hizmeti günlük yedekleri: [TAMAMLANACAK]"
+        }
+      ]
+    }
+  },
+  "consentDefinitions": [
+    {
+      "key": "aiFeedbackConsent",
+      "title": "Yapay Zekâ Desteği (Hatamı Açıkla, Konuyu Anlat, Asistan)",
+      "description": "Hatamı Açıkla, Konuyu Anlat ve Asistan özelliklerinde yalnızca ders konusu, soru metni, seçtiğin cevap, doğru cevap ve sınıf düzeyin (asistanda yazdığın mesaj) kısa Türkçe açıklama üretmek için yapay zekâ hizmetine iletilir. İnternet sürümünde bu hizmet yurt dışındaki GroqCloud'dur (ABD); bilgisayar sürümünde yerel model kullanılabilir. Ad, soyad, okul, öğrenci numarası ve e-posta gönderilmez. Onay vermezsen kayıtlı hazır açıklamalar gösterilir."
+    },
+    {
+      "key": "learningAnalyticsConsent",
+      "title": "Kişiselleştirilmiş Zorluk ve Çalışma Özeti",
+      "description": "Çözülen soru sayıları, yanlış yapılan konular ve quiz puanları; zorlandığın alanları özetleyen kişisel çalışma önerileri üretmek amacıyla işlenir. Onay vermezsen yalnızca temel test sonucu gösterilir."
+    }
+  ],
+  "seedUsers": [
+    {
+      "id": "stu_elif",
+      "role": "student",
+      "firstName": "Elif",
+      "lastName": "Yılmaz",
+      "school": "Atatürk Ortaokulu",
+      "studentNumber": "412",
+      "gradeLevel": "6. Sınıf",
+      "plainPassword": "demo123",
+      "isDemo": true,
+      "hasInitialKvkk": true,
+      "aiFeedbackConsent": true,
+      "learningAnalyticsConsent": true
+    },
+    {
+      "id": "stu_zeynep",
+      "role": "student",
+      "firstName": "Zeynep",
+      "lastName": "Kaya",
+      "school": "Atatürk Ortaokulu",
+      "studentNumber": "105",
+      "gradeLevel": "6. Sınıf",
+      "plainPassword": "eski123",
+      "isDemo": false,
+      "hasInitialKvkk": false,
+      "aiFeedbackConsent": false,
+      "learningAnalyticsConsent": false
+    },
+    {
+      "id": "stu_mert",
+      "role": "student",
+      "firstName": "Mert",
+      "lastName": "Demir",
+      "school": "Atatürk Ortaokulu",
+      "studentNumber": "518",
+      "gradeLevel": "7. Sınıf",
+      "plainPassword": "mert123",
+      "isDemo": false,
+      "hasInitialKvkk": true,
+      "aiFeedbackConsent": false,
+      "learningAnalyticsConsent": false
+    },
+    {
+      "id": "par_ayse",
+      "role": "parent",
+      "firstName": "Ayşe",
+      "lastName": "Yılmaz",
+      "email": "veli.yilmaz@demo.local",
+      "plainPassword": "veli123",
+      "isDemo": true,
+      "hasInitialKvkk": true,
+      "aiFeedbackConsent": false,
+      "learningAnalyticsConsent": true
+    },
+    {
+      "id": "stu_deniz",
+      "role": "student",
+      "firstName": "Deniz",
+      "lastName": "Arslan",
+      "school": "Atatürk Anadolu Lisesi",
+      "studentNumber": "1201",
+      "gradeLevel": "12. Sınıf",
+      "plainPassword": "deniz123",
+      "isDemo": true,
+      "hasInitialKvkk": true,
+      "aiFeedbackConsent": true,
+      "learningAnalyticsConsent": true
+    },
+    {
+      "id": "tch_ahmet",
+      "role": "teacher",
+      "firstName": "Ahmet",
+      "lastName": "Öztürk",
+      "email": "ogretmen.ozturk@demo.local",
+      "school": "Atatürk Ortaokulu",
+      "branch": "Matematik",
+      "plainPassword": "ogretmen123",
+      "isDemo": true,
+      "hasInitialKvkk": true,
+      "aiFeedbackConsent": false,
+      "learningAnalyticsConsent": false
+    }
+  ],
+  "teacherStudents": [
+    { "id": "ts_1", "teacherId": "tch_ahmet", "studentId": "stu_elif" },
+    { "id": "ts_2", "teacherId": "tch_ahmet", "studentId": "stu_mert" },
+    { "id": "ts_3", "teacherId": "tch_ahmet", "studentId": "stu_zeynep" }
+  ],
+  "parentLinks": [
+    {
+      "id": "link_demo_1",
+      "parentId": "par_ayse",
+      "studentId": "stu_elif",
+      "pairingCode": "OGR-412-DEMO",
+      "teacherName": "Ahmet Öztürk (Demo Öğretmen)",
+      "linkedAt": "2026-11-28T10:00:00+03:00"
+    }
+  ],
+  "pairingCodes": [
+    {
+      "code": "OGR-412-DEMO",
+      "studentId": "stu_elif",
+      "teacherId": "tch_ahmet",
+      "teacherName": "Ahmet Öztürk (Matematik Öğretmeni)",
+      "used": true,
+      "usedByParentId": "par_ayse",
+      "usedAt": "2026-11-28T10:00:00+03:00"
+    },
+    {
+      "code": "OGR-2026-MERT",
+      "studentId": "stu_mert",
+      "teacherId": "tch_ahmet",
+      "teacherName": "Ahmet Öztürk (Matematik Öğretmeni)",
+      "used": false,
+      "usedByParentId": null,
+      "usedAt": null
+    },
+    {
+      "code": "OGR-2026-ELIF",
+      "studentId": "stu_elif",
+      "teacherId": "tch_ahmet",
+      "teacherName": "Ahmet Öztürk (Matematik Öğretmeni)",
+      "used": false,
+      "usedByParentId": null,
+      "usedAt": null
+    }
+  ],
+  "schedules": [
+    {
+      "id": "sch_1",
+      "studentId": "stu_elif",
+      "type": "school",
+      "subject": "Matematik",
+      "title": "Matematik (Okul Dersi)",
+      "dayLabel": "Bugün",
+      "timeRange": "14:00 - 14:40",
+      "status": "Tamamlandı"
+    },
+    {
+      "id": "sch_2",
+      "studentId": "stu_elif",
+      "type": "study",
+      "subject": "Kesirler",
+      "title": "Kesirler Çalışma Oturumu (3 Ana Soru)",
+      "dayLabel": "Bugün",
+      "timeRange": "18:00 - 18:30",
+      "status": "Başlamaya Hazır"
+    },
+    {
+      "id": "sch_3",
+      "studentId": "stu_mert",
+      "type": "study",
+      "subject": "Ondalık Gösterim",
+      "title": "Mert Özel Çalışma Oturumu",
+      "dayLabel": "Bugün",
+      "timeRange": "19:00 - 19:30",
+      "status": "Planlandı"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_1",
+      "studentId": "stu_elif",
+      "title": "Çalışma Oturumu Hatırlatması (Demo bildirimi)",
+      "message": "Elif Yılmaz'ın 18:00 Kesirler çalışma oturumu planlandı. Öğrenci zamanında başlamazsa 10. dakikada bu alanda tek seferlik uyarı görünür.",
+      "createdAt": "2026-11-28T18:00:00+03:00",
+      "type": "info"
+    },
+    {
+      "id": "notif_2",
+      "studentId": "stu_mert",
+      "title": "Gizli Öğrenci Bildirimi (Sadece Mert'in velisi görmeli)",
+      "message": "Mert Demir'in 19:00 oturumu için örnek bildirim.",
+      "createdAt": "2026-11-28T19:00:00+03:00",
+      "type": "info"
+    }
+  ],
+  "programCatalog": [
+    { "id": "p_bm_teknik", "university": "Örnek Teknik Üniversitesi (örnek veri)", "department": "Bilgisayar Mühendisliği", "scoreType": "SAY", "year": 2025, "tytNet": 100.0, "aytNet": 68.0, "isExample": true },
+    { "id": "p_bm_devlet", "university": "Örnek Devlet Üniversitesi (örnek veri)", "department": "Bilgisayar Mühendisliği", "scoreType": "SAY", "year": 2025, "tytNet": 88.0, "aytNet": 52.0, "isExample": true },
+    { "id": "p_bm_anadolu", "university": "Örnek Anadolu Üniversitesi (örnek veri)", "department": "Bilgisayar Mühendisliği", "scoreType": "SAY", "year": 2025, "tytNet": 78.0, "aytNet": 38.0, "isExample": true },
+    { "id": "p_eem_teknik", "university": "Örnek Teknik Üniversitesi (örnek veri)", "department": "Elektrik-Elektronik Mühendisliği", "scoreType": "SAY", "year": 2025, "tytNet": 96.0, "aytNet": 63.0, "isExample": true },
+    { "id": "p_eem_anadolu", "university": "Örnek Anadolu Üniversitesi (örnek veri)", "department": "Elektrik-Elektronik Mühendisliği", "scoreType": "SAY", "year": 2025, "tytNet": 76.0, "aytNet": 36.0, "isExample": true },
+    { "id": "p_tip_tip", "university": "Örnek Tıp Üniversitesi (örnek veri)", "department": "Tıp", "scoreType": "SAY", "year": 2025, "tytNet": 112.0, "aytNet": 76.0, "isExample": true },
+    { "id": "p_tip_devlet", "university": "Örnek Devlet Üniversitesi (örnek veri)", "department": "Tıp", "scoreType": "SAY", "year": 2025, "tytNet": 108.0, "aytNet": 72.0, "isExample": true },
+    { "id": "p_mo_egitim", "university": "Örnek Eğitim Üniversitesi (örnek veri)", "department": "Matematik Öğretmenliği", "scoreType": "SAY", "year": 2025, "tytNet": 80.0, "aytNet": 44.0, "isExample": true },
+    { "id": "p_mo_anadolu", "university": "Örnek Anadolu Üniversitesi (örnek veri)", "department": "Matematik Öğretmenliği", "scoreType": "SAY", "year": 2025, "tytNet": 72.0, "aytNet": 34.0, "isExample": true }
+  ],
+  "targetPrograms": [
+    { "studentId": "stu_deniz", "department": "Bilgisayar Mühendisliği", "preferredUniversity": "Örnek Devlet Üniversitesi (örnek veri)", "customPrograms": [] }
+  ],
+  "schoolCatalog": [    { "id": "ornek_fen", "schoolName": "Örnek Fen Lisesi (örnek veri)", "isExample": true, "pastNets": [ { "year": 2023, "net": 84.5 }, { "year": 2024, "net": 85.8 }, { "year": 2025, "net": 86.6 } ] },
+    { "id": "ornek_anadolu", "schoolName": "Örnek Anadolu Lisesi (örnek veri)", "isExample": true, "pastNets": [ { "year": 2023, "net": 72.0 }, { "year": 2024, "net": 74.3 }, { "year": 2025, "net": 75.1 } ] },
+    { "id": "ornek_sosyal", "schoolName": "Örnek Sosyal Bilimler Lisesi (örnek veri)", "isExample": true, "pastNets": [ { "year": 2023, "net": 78.2 }, { "year": 2024, "net": 79.0 }, { "year": 2025, "net": 80.4 } ] }
+  ],
+  "targetSchools": [
+    { "studentId": "stu_elif", "schoolName": "Örnek Anadolu Lisesi (örnek veri)", "isExample": true, "pastNets": [ { "year": 2023, "net": 72.0 }, { "year": 2024, "net": 74.3 }, { "year": 2025, "net": 75.1 } ] }
+  ],
+  "goals": [
+    { "id": "goal_demo1", "studentId": "stu_elif", "title": "Kesirlerde hiç yanlış yapmamak", "note": "Her akşam 3 kesir sorusu çöz.", "targetDate": "2026-12-31", "photo": false, "done": false },
+    { "id": "goal_demo2", "studentId": "stu_elif", "title": "Aralık denemesinde 70 net", "note": "Matematik ve Fen'de 2'şer net artış.", "targetDate": "2026-12-20", "photo": false, "done": false }
+  ],
+  "quizResults": [],  "exams": [
+    {
+      "id": "exam_ekim",
+      "studentId": "stu_elif",
+      "title": "Ekim Deneme Sınavı",
+      "date": "2026-10-25",
+      "subjects": [
+        { "name": "Türkçe", "classAverageNet": 11.6, "topics": [
+          { "name": "Sözcükte anlam", "c": 6, "w": 1, "b": 0 },
+          { "name": "Paragraf", "c": 5, "w": 2, "b": 1 },
+          { "name": "Yazım kuralları", "c": 3, "w": 1, "b": 1 } ] },
+        { "name": "Matematik", "classAverageNet": 9.9, "topics": [
+          { "name": "Kesirler", "c": 3, "w": 4, "b": 1 },
+          { "name": "Ondalık gösterim", "c": 4, "w": 2, "b": 0 },
+          { "name": "Oran", "c": 3, "w": 2, "b": 1 } ] },
+        { "name": "Fen Bilimleri", "classAverageNet": 11.4, "topics": [
+          { "name": "Hücre", "c": 5, "w": 2, "b": 0 },
+          { "name": "Kuvvet ve hareket", "c": 4, "w": 2, "b": 1 },
+          { "name": "Madde", "c": 4, "w": 1, "b": 1 } ] },
+        { "name": "Sosyal Bilgiler", "classAverageNet": 6.5, "topics": [
+          { "name": "Biz ve değerlerimiz", "c": 3, "w": 1, "b": 1 },
+          { "name": "Yer ve zaman", "c": 4, "w": 1, "b": 0 } ] },
+        { "name": "İngilizce", "classAverageNet": 5.8, "topics": [
+          { "name": "Vocabulary", "c": 4, "w": 1, "b": 0 },
+          { "name": "Grammar", "c": 3, "w": 1, "b": 1 } ] },
+        { "name": "Din Kültürü", "classAverageNet": 7.1, "topics": [
+          { "name": "İnanç", "c": 4, "w": 1, "b": 0 },
+          { "name": "İbadet", "c": 4, "w": 1, "b": 0 } ] }
+      ]
+    },
+    {
+      "id": "exam_kasim",
+      "studentId": "stu_elif",
+      "title": "Kasım Deneme Sınavı",
+      "date": "2026-11-22",
+      "subjects": [
+        { "name": "Türkçe", "classAverageNet": 12.4, "topics": [
+          { "name": "Sözcükte anlam", "c": 6, "w": 1, "b": 0 },
+          { "name": "Paragraf", "c": 5, "w": 2, "b": 1 },
+          { "name": "Yazım kuralları", "c": 4, "w": 1, "b": 0 } ] },
+        { "name": "Matematik", "classAverageNet": 10.8, "topics": [
+          { "name": "Kesirler", "c": 4, "w": 3, "b": 1 },
+          { "name": "Ondalık gösterim", "c": 5, "w": 1, "b": 0 },
+          { "name": "Oran", "c": 4, "w": 1, "b": 1 } ] },
+        { "name": "Fen Bilimleri", "classAverageNet": 12.1, "topics": [
+          { "name": "Hücre", "c": 6, "w": 1, "b": 0 },
+          { "name": "Kuvvet ve hareket", "c": 4, "w": 2, "b": 1 },
+          { "name": "Madde", "c": 5, "w": 1, "b": 0 } ] },
+        { "name": "Sosyal Bilgiler", "classAverageNet": 6.9, "topics": [
+          { "name": "Biz ve değerlerimiz", "c": 4, "w": 1, "b": 0 },
+          { "name": "Yer ve zaman", "c": 4, "w": 0, "b": 1 } ] },
+        { "name": "İngilizce", "classAverageNet": 6.2, "topics": [
+          { "name": "Vocabulary", "c": 5, "w": 0, "b": 0 },
+          { "name": "Grammar", "c": 3, "w": 2, "b": 0 } ] },
+        { "name": "Din Kültürü", "classAverageNet": 7.5, "topics": [
+          { "name": "İnanç", "c": 5, "w": 0, "b": 0 },
+          { "name": "İbadet", "c": 4, "w": 1, "b": 0 } ] }
+      ]
+    },
+    {"id":"yks_ekim_deniz","studentId":"stu_deniz","type":"YKS","field":"SAY","wrongPenalty":4,"title":"Ekim TYT-AYT Denemesi","date":"2026-10-26","subjects":[{"name":"TYT Türkçe","section":"TYT","classAverageNet":24.5,"topics":[{"name":"Paragraf","c":18,"w":4,"b":3},{"name":"Dil bilgisi","c":9,"w":3,"b":3}]},{"name":"TYT Sosyal Bilimler","section":"TYT","classAverageNet":9.5,"topics":[{"name":"Tarih","c":6,"w":2,"b":2},{"name":"Coğrafya","c":5,"w":2,"b":3}]},{"name":"TYT Temel Matematik","section":"TYT","classAverageNet":20,"topics":[{"name":"Problemler","c":14,"w":6,"b":5},{"name":"Temel kavramlar","c":10,"w":3,"b":2}]},{"name":"TYT Fen Bilimleri","section":"TYT","classAverageNet":9,"topics":[{"name":"Fizik","c":3,"w":2,"b":2},{"name":"Kimya","c":4,"w":1,"b":2},{"name":"Biyoloji","c":4,"w":1,"b":1}]},{"name":"AYT Matematik","section":"AYT","classAverageNet":14,"topics":[{"name":"Fonksiyonlar","c":7,"w":4,"b":4},{"name":"Türev ve integral","c":9,"w":6,"b":10}]},{"name":"AYT Fizik","section":"AYT","classAverageNet":4.5,"topics":[{"name":"Kuvvet ve hareket","c":3,"w":2,"b":2},{"name":"Elektrik","c":2,"w":2,"b":3}]},{"name":"AYT Kimya","section":"AYT","classAverageNet":4.5,"topics":[{"name":"Mol kavramı","c":3,"w":1,"b":2},{"name":"Organik kimya","c":2,"w":2,"b":3}]},{"name":"AYT Biyoloji","section":"AYT","classAverageNet":6,"topics":[{"name":"Hücre","c":4,"w":1,"b":1},{"name":"Genetik","c":3,"w":2,"b":2}]}]},
+    {"id":"yks_kasim_deniz","studentId":"stu_deniz","type":"YKS","field":"SAY","wrongPenalty":4,"title":"Kasım TYT-AYT Denemesi","date":"2026-11-23","subjects":[{"name":"TYT Türkçe","section":"TYT","classAverageNet":24.5,"topics":[{"name":"Paragraf","c":20,"w":3,"b":2},{"name":"Dil bilgisi","c":11,"w":2,"b":2}]},{"name":"TYT Sosyal Bilimler","section":"TYT","classAverageNet":9.5,"topics":[{"name":"Tarih","c":7,"w":2,"b":1},{"name":"Coğrafya","c":6,"w":2,"b":2}]},{"name":"TYT Temel Matematik","section":"TYT","classAverageNet":20,"topics":[{"name":"Problemler","c":17,"w":5,"b":3},{"name":"Temel kavramlar","c":12,"w":2,"b":1}]},{"name":"TYT Fen Bilimleri","section":"TYT","classAverageNet":9,"topics":[{"name":"Fizik","c":4,"w":2,"b":1},{"name":"Kimya","c":5,"w":1,"b":1},{"name":"Biyoloji","c":5,"w":1,"b":0}]},{"name":"AYT Matematik","section":"AYT","classAverageNet":14,"topics":[{"name":"Fonksiyonlar","c":9,"w":3,"b":3},{"name":"Türev ve integral","c":12,"w":5,"b":8}]},{"name":"AYT Fizik","section":"AYT","classAverageNet":4.5,"topics":[{"name":"Kuvvet ve hareket","c":4,"w":2,"b":1},{"name":"Elektrik","c":3,"w":2,"b":2}]},{"name":"AYT Kimya","section":"AYT","classAverageNet":4.5,"topics":[{"name":"Mol kavramı","c":4,"w":1,"b":1},{"name":"Organik kimya","c":3,"w":2,"b":2}]},{"name":"AYT Biyoloji","section":"AYT","classAverageNet":6,"topics":[{"name":"Hücre","c":5,"w":1,"b":0},{"name":"Genetik","c":4,"w":2,"b":1}]}]},
+    {"id":"exam_kasim_mert","studentId":"stu_mert","title":"Kasım Deneme Sınavı","date":"2026-11-22","subjects":[{"name":"Türkçe","classAverageNet":12.4,"topics":[{"name":"Sözcükte anlam","c":5,"w":2,"b":0},{"name":"Paragraf","c":4,"w":3,"b":1},{"name":"Yazım kuralları","c":3,"w":1,"b":1}]},{"name":"Matematik","classAverageNet":10.8,"topics":[{"name":"Kesirler","c":3,"w":4,"b":1},{"name":"Ondalık gösterim","c":4,"w":1,"b":1},{"name":"Oran","c":2,"w":3,"b":1}]},{"name":"Fen Bilimleri","classAverageNet":12.1,"topics":[{"name":"Hücre","c":5,"w":1,"b":1},{"name":"Kuvvet ve hareket","c":3,"w":3,"b":1},{"name":"Madde","c":4,"w":2,"b":0}]},{"name":"Sosyal Bilgiler","classAverageNet":6.9,"topics":[{"name":"Biz ve değerlerimiz","c":3,"w":1,"b":1},{"name":"Yer ve zaman","c":3,"w":2,"b":0}]},{"name":"İngilizce","classAverageNet":6.2,"topics":[{"name":"Vocabulary","c":4,"w":1,"b":0},{"name":"Grammar","c":2,"w":2,"b":1}]},{"name":"Din Kültürü","classAverageNet":7.5,"topics":[{"name":"İnanç","c":4,"w":1,"b":0},{"name":"İbadet","c":4,"w":0,"b":1}]}]},
+    {"id":"exam_kasim_zeynep","studentId":"stu_zeynep","title":"Kasım Deneme Sınavı","date":"2026-11-22","subjects":[{"name":"Türkçe","classAverageNet":12.4,"topics":[{"name":"Sözcükte anlam","c":6,"w":1,"b":0},{"name":"Paragraf","c":6,"w":1,"b":1},{"name":"Yazım kuralları","c":4,"w":1,"b":0}]},{"name":"Matematik","classAverageNet":10.8,"topics":[{"name":"Kesirler","c":5,"w":2,"b":1},{"name":"Ondalık gösterim","c":5,"w":1,"b":0},{"name":"Oran","c":3,"w":2,"b":1}]},{"name":"Fen Bilimleri","classAverageNet":12.1,"topics":[{"name":"Hücre","c":6,"w":1,"b":0},{"name":"Kuvvet ve hareket","c":5,"w":1,"b":1},{"name":"Madde","c":5,"w":1,"b":0}]},{"name":"Sosyal Bilgiler","classAverageNet":6.9,"topics":[{"name":"Biz ve değerlerimiz","c":4,"w":1,"b":0},{"name":"Yer ve zaman","c":4,"w":1,"b":0}]},{"name":"İngilizce","classAverageNet":6.2,"topics":[{"name":"Vocabulary","c":5,"w":0,"b":0},{"name":"Grammar","c":4,"w":1,"b":0}]},{"name":"Din Kültürü","classAverageNet":7.5,"topics":[{"name":"İnanç","c":5,"w":0,"b":0},{"name":"İbadet","c":5,"w":0,"b":0}]}]}
+  ],
+  "mistakes": [
+    {
+      "id": "mis_1", "misconceptionLabel": "Paydaları da topluyor", "studentId": "stu_elif", "subject": "Matematik", "topic": "Kesirler", "source": "Kasım Deneme Sınavı", "daysAgo": 2,
+      "question": "3/5 + 1/5 kaçtır?",
+      "options": ["4/10", "4/5", "3/25", "2/5"],
+      "studentAnswer": "4/10", "correctAnswer": "4/5",
+      "misconception": "Paydaları da topladın. Paydalar eşitse payda aynı kalır, yalnızca paylar toplanır.",
+      "explanation": "Paydalar eşit (5). Payları topla: 3 + 1 = 4. Sonuç 4/5.",
+      "similar": { "question": "2/7 + 3/7 kaçtır?", "options": ["5/14", "5/7", "6/7", "1/7"], "correctAnswer": "5/7", "hint": "Payda aynı kalır, yalnızca payları topla." },
+      "status": "open", "attempts": 0, "learnedAt": null
+    },
+    {
+      "id": "mis_2", "misconceptionLabel": "Denk kesirde yalnızca paydayı genişletiyor", "studentId": "stu_elif", "subject": "Matematik", "topic": "Kesirler", "source": "Kasım Deneme Sınavı", "daysAgo": 2,
+      "question": "Hangisi 2/3 kesrine denktir?",
+      "options": ["4/6", "3/4", "2/6", "4/3"],
+      "studentAnswer": "2/6", "correctAnswer": "4/6",
+      "misconception": "Yalnızca paydayı genişlettin. Denk kesirde pay ve payda aynı sayıyla çarpılır.",
+      "explanation": "2/3 kesrinin payını ve paydasını 2 ile çarp: 4/6.",
+      "similar": { "question": "Hangisi 3/4 kesrine denktir?", "options": ["6/8", "3/8", "6/4", "4/3"], "correctAnswer": "6/8", "hint": "Payı da paydayı da 2 ile çarp." },
+      "status": "open", "attempts": 0, "learnedAt": null
+    },
+    {
+      "id": "mis_3", "misconceptionLabel": "Oranı ters yazıyor", "studentId": "stu_elif", "subject": "Matematik", "topic": "Oran", "source": "Kasım Deneme Sınavı", "daysAgo": 2,
+      "question": "Bir sınıfta 12 kız, 18 erkek öğrenci var. Kızların erkeklere oranı nedir?",
+      "options": ["2/3", "3/2", "12/30", "3/5"],
+      "studentAnswer": "3/2", "correctAnswer": "2/3",
+      "misconception": "Oranı ters yazdın. \"Kızların erkeklere oranı\" kız sayısı bölü erkek sayısı demektir.",
+      "explanation": "12/18 oranını 6 ile sadeleştir: 2/3.",
+      "similar": { "question": "Bir kutuda 8 kalem, 12 silgi var. Kalemlerin silgilere oranı nedir?", "options": ["2/3", "3/2", "8/20", "3/5"], "correctAnswer": "2/3", "hint": "Önce söylenen pay, sonra söylenen payda olur." },
+      "status": "open", "attempts": 0, "learnedAt": null
+    },
+    {
+      "id": "mis_4", "misconceptionLabel": "Mecaz anlamı gerçek anlamla karıştırıyor", "studentId": "stu_elif", "subject": "Türkçe", "topic": "Paragraf", "source": "Kasım Deneme Sınavı", "daysAgo": 3,
+      "question": "\"Kitap okumak, insanın dünyasını genişletir.\" cümlesinde anlatılmak istenen nedir?",
+      "options": ["Kitaplar pahalıdır", "Okumak bakış açısını zenginleştirir", "İnsanlar çok seyahat etmelidir", "Dünya çok büyüktür"],
+      "studentAnswer": "Dünya çok büyüktür", "correctAnswer": "Okumak bakış açısını zenginleştirir",
+      "misconception": "Cümleyi gerçek anlamıyla okudun. \"Dünyasını genişletir\" burada mecaz anlamda kullanılmış.",
+      "explanation": "Kitap okuyan kişi yeni fikirler öğrenir; düşünce dünyası genişler.",
+      "similar": { "question": "\"Bilgi, karanlıkta yanan bir lambadır.\" cümlesinde anlatılmak istenen nedir?", "options": ["Lambalar bilgi verir", "Bilgi insana yol gösterir", "Karanlıkta okumak zordur", "Elektrik önemlidir"], "correctAnswer": "Bilgi insana yol gösterir", "hint": "Lamba burada neyi temsil ediyor olabilir?" },
+      "status": "open", "attempts": 0, "learnedAt": null
+    },
+    {
+      "id": "mis_5", "misconceptionLabel": "Sürtünmenin yönünü karıştırıyor", "studentId": "stu_elif", "subject": "Fen Bilimleri", "topic": "Kuvvet ve hareket", "source": "Kasım Deneme Sınavı", "daysAgo": 4,
+      "question": "Sürtünme kuvveti bir cismin hareketini nasıl etkiler?",
+      "options": ["Hareketi her zaman hızlandırır", "Harekete zıt yönde etki eder", "Hareket yönünde etki eder", "Hareketi hiç etkilemez"],
+      "studentAnswer": "Hareket yönünde etki eder", "correctAnswer": "Harekete zıt yönde etki eder",
+      "misconception": "Sürtünmenin yönünü karıştırdın. Sürtünme her zaman harekete karşı koyar.",
+      "explanation": "Sürtünme, yüzeyler arasında harekete karşı oluşan kuvvettir; cismi yavaşlatır.",
+      "similar": { "question": "Buz üzerinde kayan bir taş neden sonunda durur?", "options": ["Yer çekimi onu ileri iter", "Sürtünme hareketine karşı koyar", "Taşın enerjisi artar", "Hava onu hızlandırır"], "correctAnswer": "Sürtünme hareketine karşı koyar", "hint": "Taşı yavaşlatan kuvvet hangi yöne etki eder?" },
+      "status": "open", "attempts": 0, "learnedAt": null
+    },
+    {
+      "id": "mis_6", "misconceptionLabel": "He/she/it ile -s ekini unutuyor", "studentId": "stu_elif", "subject": "İngilizce", "topic": "Grammar", "source": "Kasım Deneme Sınavı", "daysAgo": 5,
+      "question": "She ___ to school every day.",
+      "options": ["go", "goes", "going", "gone"],
+      "studentAnswer": "go", "correctAnswer": "goes",
+      "misconception": "He, she ve it ile geniş zamanda fiile -s ya da -es eklenir.",
+      "explanation": "Özne \"she\" olduğu için fiil \"goes\" olur.",
+      "similar": { "question": "My brother ___ football on Sundays.", "options": ["play", "plays", "playing", "played"], "correctAnswer": "plays", "hint": "\"My brother\" yerine \"he\" diyebilirsin." },
+      "status": "open", "attempts": 0, "learnedAt": null
+    },
+    {
+      "id": "mis_7", "misconceptionLabel": "Kütle ile kuvveti karıştırıyor", "studentId": "stu_elif", "subject": "Fen Bilimleri", "topic": "Kuvvet ve hareket", "source": "Ekim Deneme Sınavı", "daysAgo": 6,
+      "question": "Kuvvetin birimi nedir?",
+      "options": ["Kilogram", "Newton", "Metre", "Litre"],
+      "studentAnswer": "Kilogram", "correctAnswer": "Newton",
+      "misconception": "Kütle ile kuvveti karıştırdın. Kilogram kütlenin birimidir.",
+      "explanation": "Kuvvet dinamometre ile ölçülür ve birimi Newton'dur (N).",
+      "similar": { "question": "Dinamometre neyi ölçer?", "options": ["Kütle", "Kuvvet", "Sıcaklık", "Hacim"], "correctAnswer": "Kuvvet", "hint": "Dinamometrenin birimi Newton'dur." },
+      "status": "learned", "attempts": 1, "learnedDaysAgo": 3, "learnedAt": null
+    },
+    {
+      "id": "mis_m1", "misconceptionLabel": "Paydaları da topluyor", "studentId": "stu_mert", "subject": "Matematik", "topic": "Kesirler", "source": "Kasım Deneme Sınavı", "daysAgo": 2,
+      "question": "2/9 + 4/9 kaçtır?",
+      "options": ["6/18", "6/9", "8/9", "2/9"],
+      "studentAnswer": "6/18", "correctAnswer": "6/9",
+      "misconception": "Paydaları da topladın. Paydalar eşitse payda aynı kalır, yalnızca paylar toplanır.",
+      "explanation": "Paydalar eşit (9). Payları topla: 2 + 4 = 6. Sonuç 6/9, sadeleşince 2/3.",
+      "similar": { "question": "1/5 + 3/5 kaçtır?", "options": ["4/10", "4/5", "3/25", "2/5"], "correctAnswer": "4/5", "hint": "Payda aynı kalır, yalnızca payları topla." },
+      "status": "open", "attempts": 0, "learnedAt": null
+    },
+    {
+      "id": "mis_m2", "misconceptionLabel": "Oranı ters yazıyor", "studentId": "stu_mert", "subject": "Matematik", "topic": "Oran", "source": "Kasım Deneme Sınavı", "daysAgo": 2,
+      "question": "Bir sepette 6 elma ve 9 armut var. Elmaların armutlara oranı nedir?",
+      "options": ["2/3", "3/2", "6/15", "3/5"],
+      "studentAnswer": "3/2", "correctAnswer": "2/3",
+      "misconception": "Oranı ters yazdın. \"Elmaların armutlara oranı\" elma sayısı bölü armut sayısı demektir.",
+      "explanation": "6/9 oranını 3 ile sadeleştir: 2/3.",
+      "similar": { "question": "Bir kümeste 4 tavuk, 10 civciv var. Tavukların civcivlere oranı nedir?", "options": ["2/5", "5/2", "4/14", "2/7"], "correctAnswer": "2/5", "hint": "Önce söylenen pay, sonra söylenen payda olur." },
+      "status": "open", "attempts": 0, "learnedAt": null
+    },
+    {
+      "id": "mis_m3", "misconceptionLabel": "Sürtünmenin yönünü karıştırıyor", "studentId": "stu_mert", "subject": "Fen Bilimleri", "topic": "Kuvvet ve hareket", "source": "Kasım Deneme Sınavı", "daysAgo": 3,
+      "question": "Masada itilen bir kitaba etki eden sürtünme kuvvetinin yönü nedir?",
+      "options": ["İtme yönünde", "İtmeye zıt yönde", "Yukarı doğru", "Sürtünme oluşmaz"],
+      "studentAnswer": "İtme yönünde", "correctAnswer": "İtmeye zıt yönde",
+      "misconception": "Sürtünmenin yönünü karıştırdın. Sürtünme her zaman harekete karşı koyar.",
+      "explanation": "Kitap ileri giderken masa yüzeyi onu geriye doğru zorlar; sürtünme harekete zıttır.",
+      "similar": { "question": "Kayan bir kızak neden zamanla yavaşlar?", "options": ["Kar onu iter", "Sürtünme hareketine karşı koyar", "Hava onu hızlandırır", "Yer çekimi azalır"], "correctAnswer": "Sürtünme hareketine karşı koyar", "hint": "Yavaşlatan kuvvet hareketin hangi yönündedir?" },
+      "status": "open", "attempts": 0, "learnedAt": null
+    },
+    {
+      "id": "mis_z1", "misconceptionLabel": "Paydaları da topluyor", "studentId": "stu_zeynep", "subject": "Matematik", "topic": "Kesirler", "source": "Kasım Deneme Sınavı", "daysAgo": 1,
+      "question": "1/7 + 3/7 kaçtır?",
+      "options": ["4/14", "4/7", "3/49", "2/7"],
+      "studentAnswer": "4/14", "correctAnswer": "4/7",
+      "misconception": "Paydaları da topladın. Paydalar eşitse payda aynı kalır, yalnızca paylar toplanır.",
+      "explanation": "Paydalar eşit (7). Payları topla: 1 + 3 = 4. Sonuç 4/7.",
+      "similar": { "question": "2/11 + 5/11 kaçtır?", "options": ["7/22", "7/11", "10/11", "3/11"], "correctAnswer": "7/11", "hint": "Payda aynı kalır, yalnızca payları topla." },
+      "status": "open", "attempts": 0, "learnedAt": null
+    },
+    {
+      "id": "mis_z2", "misconceptionLabel": "Mecaz anlamı gerçek anlamla karıştırıyor", "studentId": "stu_zeynep", "subject": "Türkçe", "topic": "Paragraf", "source": "Kasım Deneme Sınavı", "daysAgo": 1,
+      "question": "\"Ağzından bal damlıyor.\" sözüyle anlatılmak istenen nedir?",
+      "options": ["Bal yemeyi seviyor", "Tatlı ve güzel konuşuyor", "Çok aç", "Arı yetiştiriyor"],
+      "studentAnswer": "Bal yemeyi seviyor", "correctAnswer": "Tatlı ve güzel konuşuyor",
+      "misconception": "Sözü gerçek anlamıyla okudun. Burada \"bal\" tatlı ve hoş sözler için mecaz olarak kullanılmış.",
+      "explanation": "Deyim, kişinin hoş ve tatlı konuştuğunu anlatır.",
+      "similar": { "question": "\"Eli açık biri\" ne demektir?", "options": ["Elleri hep açık duran", "Cömert", "Eli yaralı", "Çok çalışkan"], "correctAnswer": "Cömert", "hint": "Söz gerçek anlamda mı, mecaz anlamda mı kullanılmış?" },
+      "status": "open", "attempts": 0, "learnedAt": null
+    }
+  ],
+  "focusSettings": [
+    { "studentId": "stu_elif", "focusMinutes": 25, "breakMinutes": 5, "dailyGoalMinutes": 60 }
+  ],
+  "focusSessions": [
+    { "id": "fs_1", "studentId": "stu_elif", "daysAgo": 0, "minutes": 25, "completed": true, "leftCount": 0, "subject": "Matematik" },
+    { "id": "fs_2", "studentId": "stu_elif", "daysAgo": 1, "minutes": 25, "completed": true, "leftCount": 1, "subject": "Türkçe" },
+    { "id": "fs_3", "studentId": "stu_elif", "daysAgo": 1, "minutes": 20, "completed": true, "leftCount": 0, "subject": "Matematik" },
+    { "id": "fs_4", "studentId": "stu_elif", "daysAgo": 2, "minutes": 25, "completed": true, "leftCount": 2, "subject": "Fen Bilimleri" },
+    { "id": "fs_5", "studentId": "stu_elif", "daysAgo": 3, "minutes": 15, "completed": false, "leftCount": 3, "subject": "Matematik" },
+    { "id": "fs_6", "studentId": "stu_elif", "daysAgo": 4, "minutes": 25, "completed": true, "leftCount": 0, "subject": "İngilizce" },
+    { "id": "fs_7", "studentId": "stu_elif", "daysAgo": 6, "minutes": 25, "completed": true, "leftCount": 1, "subject": "Matematik" },
+    { "id": "fs_8", "studentId": "stu_elif", "daysAgo": 8, "minutes": 30, "completed": true, "leftCount": 0, "subject": "Matematik" },
+    { "id": "fs_9", "studentId": "stu_elif", "daysAgo": 11, "minutes": 30, "completed": true, "leftCount": 0, "subject": "Türkçe" },
+    { "id": "fs_10", "studentId": "stu_elif", "daysAgo": 15, "minutes": 30, "completed": true, "leftCount": 1, "subject": "Fen Bilimleri" },
+    { "id": "fs_11", "studentId": "stu_elif", "daysAgo": 20, "minutes": 30, "completed": true, "leftCount": 0, "subject": "Matematik" },
+    { "id": "fs_z1", "studentId": "stu_zeynep", "daysAgo": 0, "minutes": 45, "completed": true, "leftCount": 0, "subject": "Fen Bilimleri" },
+    { "id": "fs_z2", "studentId": "stu_zeynep", "daysAgo": 1, "minutes": 45, "completed": true, "leftCount": 0, "subject": "Matematik" },
+    { "id": "fs_z3", "studentId": "stu_zeynep", "daysAgo": 2, "minutes": 30, "completed": true, "leftCount": 1, "subject": "Türkçe" },
+    { "id": "fs_z4", "studentId": "stu_zeynep", "daysAgo": 4, "minutes": 45, "completed": true, "leftCount": 0, "subject": "Matematik" },
+    { "id": "fs_z5", "studentId": "stu_zeynep", "daysAgo": 6, "minutes": 45, "completed": true, "leftCount": 0, "subject": "İngilizce" },
+    { "id": "fs_z6", "studentId": "stu_zeynep", "daysAgo": 9, "minutes": 90, "completed": true, "leftCount": 0, "subject": "Matematik" },
+    { "id": "fs_z7", "studentId": "stu_zeynep", "daysAgo": 12, "minutes": 90, "completed": true, "leftCount": 1, "subject": "Fen Bilimleri" },
+    { "id": "fs_z8", "studentId": "stu_zeynep", "daysAgo": 16, "minutes": 120, "completed": true, "leftCount": 0, "subject": "Matematik" },
+    { "id": "fs_z9", "studentId": "stu_zeynep", "daysAgo": 22, "minutes": 135, "completed": true, "leftCount": 0, "subject": "Türkçe" },
+    { "id": "fs_m1", "studentId": "stu_mert", "daysAgo": 1, "minutes": 20, "completed": false, "leftCount": 3, "subject": "Matematik" },
+    { "id": "fs_m2", "studentId": "stu_mert", "daysAgo": 3, "minutes": 25, "completed": true, "leftCount": 2, "subject": "Fen Bilimleri" },
+    { "id": "fs_m3", "studentId": "stu_mert", "daysAgo": 10, "minutes": 25, "completed": true, "leftCount": 1, "subject": "Türkçe" },
+    { "id": "fs_m4", "studentId": "stu_mert", "daysAgo": 14, "minutes": 20, "completed": false, "leftCount": 4, "subject": "Matematik" }
+  ],
+  "appPolicies": [
+    { "studentId": "stu_elif", "allowedApps": ["calculator", "notes", "dictionary", "mistakes"] }
+  ],
+  "reviewLog": [
+    { "id": "rv_1", "studentId": "stu_elif", "mistakeId": "mis_7", "mode": "review", "daysAgo": 3, "correct": true },
+    { "id": "rv_2", "studentId": "stu_elif", "mistakeId": null, "mode": "review", "daysAgo": 0, "correct": true },
+    { "id": "rv_3", "studentId": "stu_elif", "mistakeId": null, "mode": "practice", "daysAgo": 0, "correct": true },
+    { "id": "rv_4", "studentId": "stu_elif", "mistakeId": null, "mode": "review", "daysAgo": 1, "correct": true },
+    { "id": "rv_5", "studentId": "stu_elif", "mistakeId": null, "mode": "review", "daysAgo": 1, "correct": true },
+    { "id": "rv_6", "studentId": "stu_elif", "mistakeId": null, "mode": "practice", "daysAgo": 2, "correct": true },
+    { "id": "rv_7", "studentId": "stu_elif", "mistakeId": null, "mode": "review", "daysAgo": 4, "correct": true },
+    { "id": "rv_8", "studentId": "stu_elif", "mistakeId": null, "mode": "review", "daysAgo": 5, "correct": true },
+    { "id": "rv_9", "studentId": "stu_elif", "mistakeId": null, "mode": "practice", "daysAgo": 6, "correct": true },
+    { "id": "rv_10", "studentId": "stu_elif", "mistakeId": null, "mode": "review", "daysAgo": 8, "correct": true },
+    { "id": "rv_11", "studentId": "stu_elif", "mistakeId": null, "mode": "review", "daysAgo": 9, "correct": true },
+    { "id": "rv_12", "studentId": "stu_elif", "mistakeId": null, "mode": "practice", "daysAgo": 10, "correct": true },
+    { "id": "rv_13", "studentId": "stu_elif", "mistakeId": null, "mode": "review", "daysAgo": 12, "correct": true },
+    { "id": "rv_14", "studentId": "stu_elif", "mistakeId": null, "mode": "review", "daysAgo": 13, "correct": true },
+    { "id": "rv_15", "studentId": "stu_elif", "mistakeId": null, "mode": "practice", "daysAgo": 15, "correct": true },
+    { "id": "rv_16", "studentId": "stu_elif", "mistakeId": null, "mode": "review", "daysAgo": 17, "correct": true },
+    { "id": "rv_17", "studentId": "stu_elif", "mistakeId": null, "mode": "review", "daysAgo": 20, "correct": true },
+    { "id": "rv_18", "studentId": "stu_elif", "mistakeId": null, "mode": "practice", "daysAgo": 23, "correct": true },
+    { "id": "rv_19", "studentId": "stu_elif", "mistakeId": null, "mode": "review", "daysAgo": 26, "correct": true },
+    { "id": "rv_z1", "studentId": "stu_zeynep", "mistakeId": null, "mode": "review", "daysAgo": 0, "correct": true },
+    { "id": "rv_z2", "studentId": "stu_zeynep", "mistakeId": null, "mode": "review", "daysAgo": 2, "correct": true },
+    { "id": "rv_z3", "studentId": "stu_zeynep", "mistakeId": null, "mode": "practice", "daysAgo": 3, "correct": true },
+    { "id": "rv_z4", "studentId": "stu_zeynep", "mistakeId": null, "mode": "review", "daysAgo": 5, "correct": false },
+    { "id": "rv_m1", "studentId": "stu_mert", "mistakeId": null, "mode": "review", "daysAgo": 2, "correct": false }
+  ]
+}

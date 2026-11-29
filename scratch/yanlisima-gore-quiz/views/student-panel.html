@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Çalışma Panelim — Stawa</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body data-tabbar="panel">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/ogrenci" class="brand" aria-label="Çalışma panelim">
+        <svg class="brand-star" viewBox="0 0 1622 1510" aria-hidden="true"><polygon fill="#A9CBEB" points="811,0 997,575 1598,575 1113,930 1298,1502 811,1150 325,1502 510,930 24,575 626,575"/></svg>
+        <span class="brand-word">stawa</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/profil" class="nav-btn">Profil</a>
+        <button type="button" class="nav-btn" id="logout-btn">Çıkış yap</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="greeting">
+      <div>
+        <h1 id="student-welcome">Merhaba!</h1>
+        <p id="student-meta"></p>
+      </div>
+    </div>
+
+    <nav class="hub" id="student-hub" aria-label="Kısayollar"></nav>
+
+    <section class="quiz-surface" id="quiz-card" aria-live="polite">
+      Yükleniyor...
+    </section>
+
+    <section class="card" id="today-card" aria-label="Bugünkü çalışma">Yükleniyor...</section>
+
+    <section class="card">
+      <h2>Bugünkü programım</h2>
+      <div id="student-schedule-list">Yükleniyor...</div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+  <script src="/reminders.js"></script>
+  <script src="/charts.js"></script>
+  <script src="/ai-client.js"></script>
+  <script src="/quiz.js"></script>
+  <script src="/features.js"></script>
+</body>
+</html>

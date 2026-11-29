@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yanlışıma Göre Quiz — Kesirler</title>
+  <style>
+    :root {
+      --bg: #f3f6fb;
+      --card: #ffffff;
+      --text: #16202a;
+      --muted: #526071;
+      --border: #d5deea;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --primary-soft: #eff6ff;
+      --accent: #0891b2;
+      --accent-soft: #ecfeff;
+      --success: #166534;
+      --success-bg: #ecfdf5;
+      --success-border: #6ee7b7;
+      --error: #991b1b;
+      --error-bg: #fef2f2;
+      --error-border: #fca5a5;
+      --explain-bg: #fffbeb;
+      --explain-border: #fcd34d;
+      --explain-text: #78350f;
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: linear-gradient(180deg, #e8f0fe 0%, var(--bg) 100%);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 20px 14px 40px;
+      line-height: 1.5;
+    }
+
+    .app {
+      width: 100%;
+      max-width: 560px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 20px;
+      box-shadow: 0 12px 30px rgba(22, 32, 42, 0.08);
+    }
+
+    .theme-badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border: 1px solid #bfdbfe;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .start-screen {
+      text-align: center;
+      padding: 12px 4px 4px;
+    }
+
+    .start-screen h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      line-height: 1.2;
+    }
+
+    .topic-pill {
+      display: inline-block;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #1e293b;
+      background: #f1f5f9;
+      border: 1px solid var(--border);
+      padding: 6px 16px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+    }
+
+    .start-desc {
+      margin: 0 auto 22px;
+      max-width: 420px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 20px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--primary);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .question-title {
+      margin: 0 0 16px;
+      font-size: 1.35rem;
+      font-weight: 800;
+      line-height: 1.35;
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .option-btn {
+      appearance: none;
+      width: 100%;
+      min-height: 58px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      border: 2px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      font-size: 1.15rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+      transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.08s ease;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .option-btn:active:not(:disabled) {
+      transform: scale(0.99);
+    }
+
+    .option-btn:disabled {
+      cursor: default;
+    }
+
+    .option-btn.is-correct {
+      border-color: var(--success);
+      background: var(--success-bg);
+      color: var(--success);
+    }
+
+    .option-btn.is-wrong {
+      border-color: var(--error);
+      background: var(--error-bg);
+      color: var(--error);
+    }
+
+    .option-status {
+      font-size: 0.88rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .option-btn.is-correct .option-status {
+      background: #bbf7d0;
+      color: var(--success);
+    }
+
+    .option-btn.is-wrong .option-status {
+      background: #fecaca;
+      color: var(--error);
+    }
+
+    .feedback-box {
+      margin-top: 18px;
+      padding: 15px 16px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      font-size: 1rem;
+    }
+
+    .feedback-box.success {
+      background: var(--success-bg);
+      border-color: var(--success-border);
+      color: var(--success);
+    }
+
+    .feedback-box.explain {
+      background: var(--explain-bg);
+      border-color: var(--explain-border);
+      color: var(--explain-text);
+    }
+
+    .feedback-box.hint {
+      background: var(--error-bg);
+      border-color: var(--error-border);
+      color: var(--error);
+      margin-top: 14px;
+    }
+
+    .feedback-box.ai-box {
+      background: var(--accent-soft);
+      border-color: #67e8f9;
+      color: #164e63;
+      margin-top: 14px;
+    }
+
+    .ai-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+
+    .ai-badge {
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #cffafe;
+      color: #155e75;
+      border: 1px solid #67e8f9;
+    }
+
+    .ai-badge.fallback {
+      background: #fef3c7;
+      color: #92400e;
+      border-color: #fcd34d;
+    }
+
+    .feedback-heading {
+      font-weight: 800;
+      margin: 0 0 4px;
+      font-size: 1.02rem;
+    }
+
+    .feedback-box p {
+      margin: 0;
+    }
+
+    .ai-btn {
+      margin-top: 12px;
+      width: 100%;
+      min-height: 48px;
+      padding: 11px 16px;
+      border: 2px solid var(--accent);
+      border-radius: 12px;
+      background: #ffffff;
+      color: #0e7490;
+      font-size: 1rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .ai-btn:hover:not(:disabled) {
+      background: #cffafe;
+    }
+
+    .ai-btn:disabled {
+      opacity: 0.7;
+      cursor: default;
+    }
+
+    .practice-box {
+      margin-top: 18px;
+      padding: 18px 16px;
+      border-radius: 16px;
+      background: #f8fafc;
+      border: 2px dashed #93c5fd;
+    }
+
+    .practice-title {
+      margin: 0 0 8px;
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .practice-question {
+      margin: 0 0 14px;
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .primary-btn {
+      margin-top: 18px;
+      width: 100%;
+      min-height: 54px;
+      padding: 14px 20px;
+      border: none;
+      border-radius: 14px;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 1.08rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .primary-btn:hover {
+      background: var(--primary-hover);
+    }
+
+    .result-banner {
+      text-align: center;
+      padding: 20px 16px;
+      border-radius: 16px;
+      background: var(--primary-soft);
+      border: 1px solid #bfdbfe;
+      margin-bottom: 18px;
+    }
+
+    .result-score {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .result-note {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .summary-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .summary-item {
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #fafcff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.96rem;
+    }
+
+    .summary-pill {
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .summary-pill.ok {
+      background: var(--success-bg);
+      color: var(--success);
+      border: 1px solid var(--success-border);
+    }
+
+    .summary-pill.retry {
+      background: var(--explain-bg);
+      color: var(--explain-text);
+      border: 1px solid var(--explain-border);
+    }
+
+    @media (max-width: 440px) {
+      .card {
+        padding: 20px 15px;
+      }
+
+      .start-screen h1 {
+        font-size: 1.6rem;
+      }
+
+      .question-title {
+        font-size: 1.22rem;
+      }
+
+      .summary-item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <section class="card" id="app-card" aria-live="polite"></section>
+  </main>
+
+  <script>
+    const QUESTIONS = [
+      {
+        question: "1/2 + 1/3 kaçtır?",
+        options: ["2/5", "5/6", "2/6"],
+        correctAnswer: "5/6",
+        explanation: "Toplamadan önce paydaları eşitle. 1/2 = 3/6 ve 1/3 = 2/6. Payları toplayınca 5/6 elde edersin.",
+        practice: {
+          question: "1/4 + 1/2 kaçtır?",
+          options: ["3/4", "2/6", "1/4"],
+          correctAnswer: "3/4",
+          hint: "1/2 kesrini paydası 4 olacak şekilde yaz."
+        }
+      },
+      {
+        question: "3/4 − 1/8 kaçtır?",
+        options: ["1/4", "7/8", "5/8"],
+        correctAnswer: "5/8",
+        explanation: "3/4 kesrini 6/8 olarak yaz. Paydalar eşit olunca 6/8 − 1/8 = 5/8 olur.",
+        practice: {
+          question: "5/6 − 1/3 kaçtır?",
+          options: ["2/3", "1/2", "4/6"],
+          correctAnswer: "1/2",
+          hint: "1/3 kesrini paydası 6 olacak şekilde yaz."
+        }
+      },
+      {
+        question: "2/3 ve 3/5 kesirlerinden hangisi daha büyüktür?",
+        options: ["2/3", "3/5", "İkisi eşit"],
+        correctAnswer: "2/3",
+        explanation: "Paydaları 15’e eşitle. 2/3 = 10/15 ve 3/5 = 9/15. Bu yüzden 2/3 daha büyüktür.",
+        practice: {
+          question: "3/4 ve 4/5 kesirlerinden hangisi daha büyüktür?",
+          options: ["3/4", "İkisi eşit", "4/5"],
+          correctAnswer: "4/5",
+          hint: "İki kesri de paydası 20 olacak şekilde yaz."
+        }
+      }
+    ];
+
+    const state = {
+      screen: "start", // "start" | "quiz" | "summary"
+      currentIndex: 0,
+      mainSelected: null,
+      mainStatus: "idle", // "idle" | "correct" | "wrong"
+      aiStatus: "idle", // "idle" | "loading" | "done"
+      aiSource: null, // "ollama" | "fallback"
+      aiText: "",
+      practiceWrongSelections: [],
+      practiceSolved: false,
+      firstTryResults: []
+    };
+
+    const cardEl = document.getElementById("app-card");
+
+    function escapeHtml(text) {
+      return String(text)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function resetQuestionState() {
+      state.mainSelected = null;
+      state.mainStatus = "idle";
+      state.aiStatus = "idle";
+      state.aiSource = null;
+      state.aiText = "";
+      state.practiceWrongSelections = [];
+      state.practiceSolved = false;
+    }
+
+    function startQuiz() {
+      state.screen = "quiz";
+      state.currentIndex = 0;
+      state.firstTryResults = [];
+      resetQuestionState();
+      render();
+    }
+
+    function handleMainSelect(optionText) {
+      if (state.mainStatus !== "idle") return;
+      const currentQ = QUESTIONS[state.currentIndex];
+      state.mainSelected = optionText;
+
+      if (optionText === currentQ.correctAnswer) {
+        state.mainStatus = "correct";
+        state.firstTryResults[state.currentIndex] = true;
+      } else {
+        state.mainStatus = "wrong";
+        state.firstTryResults[state.currentIndex] = false;
+        state.aiStatus = "idle";
+        state.aiSource = null;
+        state.aiText = "";
+        state.practiceWrongSelections = [];
+        state.practiceSolved = false;
+      }
+      render();
+    }
+
+    async function requestAiExplanation() {
+      if (state.aiStatus === "loading") return;
+      const currentQ = QUESTIONS[state.currentIndex];
+      const questionIdx = state.currentIndex;
+      const selectedWrong = state.mainSelected;
+
+      state.aiStatus = "loading";
+      state.aiText = "";
+      state.aiSource = null;
+      render();
+
+      try {
+        const res = await fetch("/api/ai/feedback", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            question: currentQ.question,
+            selectedAnswer: selectedWrong,
+            correctAnswer: currentQ.correctAnswer
+          })
+        });
+
+        const data = await res.json();
+        if (state.currentIndex !== questionIdx || state.mainStatus !== "wrong") return;
+
+        if (res.ok && data.ok && data.explanation) {
+          state.aiStatus = "done";
+          state.aiSource = "ollama";
+          state.aiText = data.explanation;
+        } else {
+          state.aiStatus = "done";
+          state.aiSource = "fallback";
+          state.aiText = currentQ.explanation;
+        }
+      } catch (_err) {
+        if (state.currentIndex !== questionIdx || state.mainStatus !== "wrong") return;
+        state.aiStatus = "done";
+        state.aiSource = "fallback";
+        state.aiText = currentQ.explanation;
+      }
+
+      render();
+    }
+
+    function handlePracticeSelect(optionText) {
+      if (state.practiceSolved) return;
+      const practice = QUESTIONS[state.currentIndex].practice;
+
+      if (optionText === practice.correctAnswer) {
+        state.practiceSolved = true;
+      } else if (!state.practiceWrongSelections.includes(optionText)) {
+        state.practiceWrongSelections.push(optionText);
+      }
+      render();
+    }
+
+    function goNextQuestion() {
+      if (state.currentIndex + 1 < QUESTIONS.length) {
+        state.currentIndex += 1;
+        resetQuestionState();
+      } else {
+        state.screen = "summary";
+      }
+      render();
+    }
+
+    function renderStart() {
+      cardEl.innerHTML = `
+        <div class="start-screen">
+          <span class="theme-badge">Öğrenmeyi Yeniden Tasarla</span>
+          <h1>Yanlışıma Göre Quiz</h1>
+          <div class="topic-pill">Konu: Kesirler</div>
+          <p class="start-desc">
+            Üç soruluk mini testi çöz. Yanlış yaptığın sorularda hemen kısa açıklama, yerel yapay zekâ desteği ve aynı beceriyi pekiştiren tekrar sorusu al.
+          </p>
+          <button type="button" class="primary-btn" id="start-btn">Teste Başla</button>
+        </div>
+      `;
+
+      document.getElementById("start-btn").addEventListener("click", startQuiz);
+    }
+
+    function renderAiBlock() {
+      if (state.aiStatus === "idle") {
+        return `
+          <button type="button" class="ai-btn" id="explain-ai-btn">
+            Hatamı Açıkla
+          </button>
+        `;
+      }
+
+      if (state.aiStatus === "loading") {
+        return `
+          <button type="button" class="ai-btn" id="explain-ai-btn" disabled>
+            Yapay zekâ (qwen3:4b) açıklıyor...
+          </button>
+        `;
+      }
+
+      const isLive = state.aiSource === "ollama";
+      const badgeClass = isLive ? "ai-badge" : "ai-badge fallback";
+      const badgeText = isLive ? "Canlı AI · qwen3:4b" : "Hazır açıklama";
+
+      return `
+        <div class="feedback-box ai-box" id="ai-explanation-box">
+          <div class="ai-header">
+            <span class="feedback-heading">Hatamı Açıkla</span>
+            <span class="${badgeClass}">${badgeText}</span>
+          </div>
+          <p>${escapeHtml(state.aiText)}</p>
+        </div>
+      `;
+    }
+
+    function renderQuiz() {
+      const total = QUESTIONS.length;
+      const q = QUESTIONS[state.currentIndex];
+      const progressPct = ((state.currentIndex + 1) / total) * 100;
+      const mainLocked = state.mainStatus !== "idle";
+
+      const mainOptionsHtml = q.options.map((opt) => {
+        let cls = "option-btn";
+        let statusTag = "";
+        if (mainLocked && opt === state.mainSelected) {
+          if (state.mainStatus === "correct") {
+            cls += " is-correct";
+            statusTag = `<span class="option-status">Doğru</span>`;
+          } else {
+            cls += " is-wrong";
+            statusTag = `<span class="option-status">Yanlış</span>`;
+          }
+        }
+
+        return `
+          <button
+            type="button"
+            class="${cls}"
+            data-main-option="${escapeHtml(opt)}"
+            ${mainLocked ? "disabled" : ""}
+          >
+            <span>${escapeHtml(opt)}</span>
+            ${statusTag}
+          </button>
+        `;
+      }).join("");
+
+      let belowHtml = "";
+
+      if (state.mainStatus === "correct") {
+        belowHtml = `
+          <div class="feedback-box success">
+            <div class="feedback-heading">Doğru!</div>
+            <p>İlk denemede doğru cevap verdin.</p>
+          </div>
+          <button type="button" class="primary-btn" id="continue-btn">Devam Et</button>
+        `;
+      } else if (state.mainStatus === "wrong") {
+        const practice = q.practice;
+        const practiceOptionsHtml = practice.options.map((opt) => {
+          let cls = "option-btn";
+          let statusTag = "";
+          const triedWrong = state.practiceWrongSelections.includes(opt);
+
+          if (state.practiceSolved && opt === practice.correctAnswer) {
+            cls += " is-correct";
+            statusTag = `<span class="option-status">Doğru</span>`;
+          } else if (triedWrong) {
+            cls += " is-wrong";
+            statusTag = `<span class="option-status">Yanlış</span>`;
+          }
+
+          const disabled = state.practiceSolved || triedWrong;
+
+          return `
+            <button
+              type="button"
+              class="${cls}"
+              data-practice-option="${escapeHtml(opt)}"
+              ${disabled ? "disabled" : ""}
+            >
+              <span>${escapeHtml(opt)}</span>
+              ${statusTag}
+            </button>
+          `;
+        }).join("");
+
+        let practiceFeedbackHtml = "";
+        if (!state.practiceSolved && state.practiceWrongSelections.length > 0) {
+          practiceFeedbackHtml = `
+            <div class="feedback-box hint">
+              <div class="feedback-heading">Yanlış cevap — İpucu</div>
+              <p>${escapeHtml(practice.hint)}</p>
+            </div>
+          `;
+        } else if (state.practiceSolved) {
+          practiceFeedbackHtml = `
+            <div class="feedback-box success">
+              <div class="feedback-heading">Doğru!</div>
+              <p>Harika, benzer soruyu çözdün. Sıradaki adıma geçebilirsin.</p>
+            </div>
+            <button type="button" class="primary-btn" id="continue-btn">Devam Et</button>
+          `;
+        }
+
+        belowHtml = `
+          <div class="feedback-box explain">
+            <div class="feedback-heading">Yanlış cevap — Kısa Açıklama</div>
+            <p>${escapeHtml(q.explanation)}</p>
+          </div>
+
+          ${renderAiBlock()}
+
+          <div class="practice-box">
+            <h3 class="practice-title">Birlikte pekiştirelim</h3>
+            <p class="practice-question">${escapeHtml(practice.question)}</p>
+            <div class="options-list">${practiceOptionsHtml}</div>
+            ${practiceFeedbackHtml}
+          </div>
+        `;
+      }
+
+      cardEl.innerHTML = `
+        <div class="top-bar">
+          <span>Soru ${state.currentIndex + 1} / ${total}</span>
+          <span>Kesirler</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" style="width: ${progressPct}%"></div>
+        </div>
+
+        <h2 class="question-title">${escapeHtml(q.question)}</h2>
+        <div class="options-list">${mainOptionsHtml}</div>
+        ${belowHtml}
+      `;
+
+      cardEl.querySelectorAll("[data-main-option]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          handleMainSelect(btn.getAttribute("data-main-option"));
+        });
+      });
+
+      cardEl.querySelectorAll("[data-practice-option]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          handlePracticeSelect(btn.getAttribute("data-practice-option"));
+        });
+      });
+
+      const explainAiBtn = document.getElementById("explain-ai-btn");
+      if (explainAiBtn) {
+        explainAiBtn.addEventListener("click", requestAiExplanation);
+      }
+
+      const continueBtn = document.getElementById("continue-btn");
+      if (continueBtn) {
+        continueBtn.addEventListener("click", goNextQuestion);
+      }
+    }
+
+    function renderSummary() {
+      const total = QUESTIONS.length;
+      const firstTryCorrect = state.firstTryResults.filter(Boolean).length;
+
+      const summaryItemsHtml = QUESTIONS.map((q, idx) => {
+        const isFirstTry = Boolean(state.firstTryResults[idx]);
+        const pillClass = isFirstTry ? "ok" : "retry";
+        const pillText = isFirstTry ? "Doğru (İlk deneme)" : "Tekrarla tamamlandı";
+        return `
+          <li class="summary-item">
+            <span><strong>${idx + 1}.</strong> ${escapeHtml(q.question)}</span>
+            <span class="summary-pill ${pillClass}">${pillText}</span>
+          </li>
+        `;
+      }).join("");
+
+      cardEl.innerHTML = `
+        <div class="top-bar">
+          <span>Sonuç</span>
+          <span>Kesirler</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" style="width: 100%"></div>
+        </div>
+
+        <div class="result-banner">
+          <div class="result-score">İlk denemede ${firstTryCorrect} / ${total} doğru</div>
+          <p class="result-note">Tekrar soruları ilk deneme puanını değiştirmez, konuyu pekiştirmeni sağlar.</p>
+        </div>
+
+        <ul class="summary-list">${summaryItemsHtml}</ul>
+
+        <button type="button" class="primary-btn" id="restart-btn">Yeniden Başla</button>
+      `;
+
+      document.getElementById("restart-btn").addEventListener("click", startQuiz);
+    }
+
+    function render() {
+      if (state.screen === "start") {
+        renderStart();
+      } else if (state.screen === "quiz") {
+        renderQuiz();
+      } else {
+        renderSummary();
+      }
+    }
+
+    render();
+  </script>
+</body>
+</html>

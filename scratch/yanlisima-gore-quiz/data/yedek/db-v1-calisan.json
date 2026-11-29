@@ -1,0 +1,1012 @@
+﻿{
+    "kvkkNotices":  {
+                        "student":  {
+                                        "role":  "student",
+                                        "title":  "Öğrenci İçin KVKK Aydınlatma Metni",
+                                        "version":  "taslak-v1.2-ogrenci",
+                                        "isDraft":  true,
+                                        "updatedAt":  "2026-11-29T00:30:00+03:00",
+                                        "sections":  [
+                                                         {
+                                                             "key":  "dataController",
+                                                             "label":  "1. Veri Sorumlusu",
+                                                             "editable":  true,
+                                                             "isIncomplete":  true,
+                                                             "value":  "[TAMAMLANACAK: Veri Sorumlusu Kurum / Okul / Şirket Unvanı, MERSİS/Vergi No ve Açık Adres]"
+                                                         },
+                                                         {
+                                                             "key":  "processedData",
+                                                             "label":  "2. İşlenen Kişisel Veriler",
+                                                             "editable":  true,
+                                                             "isIncomplete":  false,
+                                                             "value":  "Kimlik ve okul bilgileri (ad, soyad, okul adı, öğrenci numarası, sınıf düzeyi), giriş güvenliği verileri (tuzlanmış parola özeti, oturum bilgisi), çalışma programı, quiz ve deneme sınavı sonuçları, yanlış yapılan sorular, odak süresi kayıtları ile KVKK aydınlatma ve rıza kayıtları."
+                                                         },
+                                                         {
+                                                             "key":  "purposes",
+                                                             "label":  "3. Kişisel Verilerin İşlenme Amaçları",
+                                                             "editable":  true,
+                                                             "isIncomplete":  false,
+                                                             "value":  "Öğrenci hesabının oluşturulması, ders/çalışma oturumlarının yönetilmesi, quiz sonuçlarının takip edilmesi, yetkili öğretmen eşleştirme kodu aracılığıyla yalnızca ilgili velinin bilgilendirilmesi ve isteğe bağlı açık rıza verilmesi halinde yapay zekâ destekli hata açıklaması ve konu anlatımı sunulması."
+                                                         },
+                                                         {
+                                                             "key":  "collectionMethod",
+                                                             "label":  "4. Toplama Yöntemi",
+                                                             "editable":  true,
+                                                             "isIncomplete":  false,
+                                                             "value":  "Kayıt ve giriş formları, çalışma ekranındaki quiz etkileşimleri ve tercih ayarları üzerinden elektronik ortamda otomatik olarak toplanmaktadır."
+                                                         },
+                                                         {
+                                                             "key":  "legalBasis",
+                                                             "label":  "5. Hukuki Sebep",
+                                                             "editable":  true,
+                                                             "isIncomplete":  true,
+                                                             "value":  "Taslak (hukuk danışmanı onayı bekliyor): Hesabın açılması, çalışma programı, test ve sınav sonuçlarının tutulması ve bağlı veliye bilgi verilmesi KVKK m.5/2(c) (hizmet sözleşmesinin kurulması ve ifası) kapsamındadır. Giriş ve güvenlik kayıtları m.5/2(ç) (hukuki yükümlülük) ve m.5/2(f) (meşru menfaat) kapsamında tutulur. Yapay zekâ özellikleri (Hatamı Açıkla, Konuyu Anlat, Asistan) ve kişiselleştirilmiş çalışma özeti yalnızca m.5/1 kapsamında açık rızaya dayanır; isteğe bağlıdır ve rıza Profil sayfasından her zaman geri alınabilir. 18 yaşından küçük öğrenciler için açık rıza veli tarafından verilmelidir. Verilerin yurt dışındaki hizmet sağlayıcılara (GroqCloud, ABD; barındırma hizmeti Render) aktarımı KVKK m.9 kapsamındadır. [TAMAMLANACAK: Hukuk danışmanı tarafından doğrulanmalı; m.9 için kullanılacak aktarım yolu (Kurul\u0027a bildirilmiş standart sözleşme ya da arızi aktarım için açık rıza) ve 18 yaş altı için veli rızasının nasıl alınacağı]"
+                                                         },
+                                                         {
+                                                             "key":  "dataTransfer",
+                                                             "label":  "6. Veri Aktarımı",
+                                                             "editable":  true,
+                                                             "isIncomplete":  true,
+                                                             "value":  "Öğrenci çalışma bilgileri yalnızca tek kullanımlık öğretmen eşleştirme kodu ile bağlanan veli ile paylaşılır. Yapay zekâ özellikleri (Hatamı Açıkla, Konuyu Anlat, Asistan) yalnızca açık rıza verilirse kullanılır. Bu durumda yalnızca ders konusu, soru metni, seçilen cevap, doğru cevap ve sınıf düzeyi (asistanda öğrencinin yazdığı mesaj) yurt dışında bulunan bulut yapay zekâ hizmeti GroqCloud\u0027a (Groq, Inc., ABD) iletilir; ad, soyad, okul, öğrenci numarası ve e-posta gönderilmez. Uygulamanın kendisi ve verileri Render (Render Services, Inc.) barındırma hizmetinde, Avrupa Birliği (Frankfurt) bölgesindeki sunucularda saklanır. Bilgisayara kurulan sürümde yapay zekâ yerel olarak (Ollama) da çalışabilir; bu durumda veri bilgisayardan çıkmaz. [TAMAMLANACAK: KVKK m.9 kapsamında yurt dışına aktarımın hukuki dayanağı (açık rıza / standart sözleşme / Kurul\u0027a bildirim), Groq ve Render ile yapılacak veri işleme sözleşmeleri ve veri saklama süreleri]"
+                                                         },
+                                                         {
+                                                             "key":  "applicationInfo",
+                                                             "label":  "7. İlgili Kişinin Hakları ve Başvuru Bilgileri",
+                                                             "editable":  true,
+                                                             "isIncomplete":  true,
+                                                             "value":  "6698 sayılı KVKK’nın 11. maddesi kapsamındaki talepleriniz için: [TAMAMLANACAK: Başvuru E-posta Adresi, KEP Adresi ve Fiziki Posta Adresi]"
+                                                         },
+                                                         {
+                                                             "key":  "retention",
+                                                             "label":  "8. Saklama Süresi",
+                                                             "editable":  true,
+                                                             "isIncomplete":  true,
+                                                             "value":  "Kişisel veriler hesap açık olduğu sürece saklanır. Hesabın silinmesi istendiğinde veriler [TAMAMLANACAK: örn. 30 gün] içinde silinir ya da anonim hâle getirilir; yasal zorunluluk gereken kayıtlar ilgili süre boyunca tutulur. Yapay zekâ hizmetine gönderilen soru metinleri Stawa tarafından ayrıca saklanmaz; hizmet sağlayıcının (GroqCloud) saklama süresi: [TAMAMLANACAK: Groq veri işleme koşullarına göre doldurulacak]. Barındırma hizmeti günlük yedekleri: [TAMAMLANACAK]"
+                                                         }
+                                                     ]
+                                    },
+                        "parent":  {
+                                       "role":  "parent",
+                                       "title":  "Veli İçin KVKK Aydınlatma Metni",
+                                       "version":  "taslak-v1.2-veli",
+                                       "isDraft":  true,
+                                       "updatedAt":  "2026-11-29T00:30:00+03:00",
+                                       "sections":  [
+                                                        {
+                                                            "key":  "dataController",
+                                                            "label":  "1. Veri Sorumlusu",
+                                                            "editable":  true,
+                                                            "isIncomplete":  true,
+                                                            "value":  "[TAMAMLANACAK: Veri Sorumlusu Kurum / Okul / Şirket Unvanı, MERSİS/Vergi No ve Açık Adres]"
+                                                        },
+                                                        {
+                                                            "key":  "processedData",
+                                                            "label":  "2. İşlenen Kişisel Veriler",
+                                                            "editable":  true,
+                                                            "isIncomplete":  false,
+                                                            "value":  "Veli kimlik ve iletişim bilgileri (ad, soyad, e-posta adresi), giriş güvenliği verileri (tuzlanmış parola özeti, oturum bilgisi), öğretmen eşleştirme kodu kaydı ve KVKK aydınlatma/rıza beyanı kayıtları."
+                                                        },
+                                                        {
+                                                            "key":  "purposes",
+                                                            "label":  "3. Kişisel Verilerin İşlenme Amaçları",
+                                                            "editable":  true,
+                                                            "isIncomplete":  false,
+                                                            "value":  "Veli hesabının oluşturulması, yetkili öğretmenin ürettiği tek kullanımlık kod ile yalnızca ilgili öğrenciyle güvenli bağlantı kurulması, bağlı öğrencinin çalışma programı ile gecikme/tamamlama bildirimlerinin görüntülenmesi."
+                                                        },
+                                                        {
+                                                            "key":  "collectionMethod",
+                                                            "label":  "4. Toplama Yöntemi",
+                                                            "editable":  true,
+                                                            "isIncomplete":  false,
+                                                            "value":  "Veli kayıt/giriş formları, eşleştirme kodu doğrulama ekranı ve tercih ayarları üzerinden elektronik ortamda toplanmaktadır."
+                                                        },
+                                                        {
+                                                            "key":  "legalBasis",
+                                                            "label":  "5. Hukuki Sebep",
+                                                            "editable":  true,
+                                                            "isIncomplete":  true,
+                                                            "value":  "Taslak (hukuk danışmanı onayı bekliyor): Veli hesabının açılması, öğretmen kodu ile öğrenciyle eşleştirme, program, bildirim ve haftalık raporların sunulması KVKK m.5/2(c) (hizmet sözleşmesinin kurulması ve ifası) kapsamındadır. Giriş ve güvenlik kayıtları m.5/2(ç) ve m.5/2(f) kapsamında tutulur. Velinin kişisel verileri yapay zekâ hizmetine gönderilmez. Barındırma hizmetinin (Render) yurt dışında olması nedeniyle aktarım KVKK m.9 kapsamındadır. [TAMAMLANACAK: Hukuk danışmanı tarafından doğrulanmalı; m.9 için kullanılacak aktarım yolu]"
+                                                        },
+                                                        {
+                                                            "key":  "dataTransfer",
+                                                            "label":  "6. Veri Aktarımı",
+                                                            "editable":  true,
+                                                            "isIncomplete":  true,
+                                                            "value":  "Veli hesabı yalnızca yetkili öğretmenin tek kullanımlık koduyla eşleştirilen öğrencinin kayıtlarına erişebilir. Uygulama ve verileri Render (Render Services, Inc.) barındırma hizmetinde, Avrupa Birliği (Frankfurt) bölgesindeki sunucularda saklanır. Velinin kişisel verileri yapay zekâ hizmetine gönderilmez. [TAMAMLANACAK: Barındırma hizmeti ile yapılacak veri işleme sözleşmesi, saklama süreleri; e-posta/SMS bildirim sağlayıcısı kullanılacaksa aktarılacak taraflar]"
+                                                        },
+                                                        {
+                                                            "key":  "applicationInfo",
+                                                            "label":  "7. İlgili Kişinin Hakları ve Başvuru Bilgileri",
+                                                            "editable":  true,
+                                                            "isIncomplete":  true,
+                                                            "value":  "6698 sayılı KVKK’nın 11. maddesi kapsamındaki talepleriniz için: [TAMAMLANACAK: Başvuru E-posta Adresi, KEP Adresi ve Fiziki Posta Adresi]"
+                                                        },
+                                                        {
+                                                            "key":  "retention",
+                                                            "label":  "8. Saklama Süresi",
+                                                            "editable":  true,
+                                                            "isIncomplete":  true,
+                                                            "value":  "Kişisel veriler hesap açık olduğu sürece saklanır. Hesabın silinmesi istendiğinde veriler [TAMAMLANACAK: örn. 30 gün] içinde silinir ya da anonim hâle getirilir; yasal zorunluluk gereken kayıtlar ilgili süre boyunca tutulur. Yapay zekâ hizmetine gönderilen soru metinleri Stawa tarafından ayrıca saklanmaz; hizmet sağlayıcının (GroqCloud) saklama süresi: [TAMAMLANACAK: Groq veri işleme koşullarına göre doldurulacak]. Barındırma hizmeti günlük yedekleri: [TAMAMLANACAK]"
+                                                        }
+                                                    ]
+                                   }
+                    },
+    "consentDefinitions":  [
+                               {
+                                   "key":  "aiFeedbackConsent",
+                                   "title":  "Yapay Zekâ Desteği (Hatamı Açıkla, Konuyu Anlat, Asistan)",
+                                   "description":  "Hatamı Açıkla, Konuyu Anlat ve Asistan özelliklerinde yalnızca ders konusu, soru metni, seçtiğin cevap, doğru cevap ve sınıf düzeyin (asistanda yazdığın mesaj) kısa Türkçe açıklama üretmek için yapay zekâ hizmetine iletilir. İnternet sürümünde bu hizmet yurt dışındaki GroqCloud\u0027dur (ABD); bilgisayar sürümünde yerel model kullanılabilir. Ad, soyad, okul, öğrenci numarası ve e-posta gönderilmez. Onay vermezsen kayıtlı hazır açıklamalar gösterilir."
+                               },
+                               {
+                                   "key":  "learningAnalyticsConsent",
+                                   "title":  "Kişiselleştirilmiş Zorluk ve Çalışma Özeti",
+                                   "description":  "Çözülen soru sayıları, yanlış yapılan konular ve quiz puanları; zorlandığın alanları özetleyen kişisel çalışma önerileri üretmek amacıyla işlenir. Onay vermezsen yalnızca temel test sonucu gösterilir."
+                               }
+                           ],
+    "users":  [
+                  {
+                      "id":  "stu_elif",
+                      "role":  "student",
+                      "firstName":  "Elif",
+                      "lastName":  "Yılmaz",
+                      "passwordSalt":  "27953c7f25a04f98",
+                      "passwordHash":  "60f0862da219224831cd456828bf73e09b5c456c99de2f1717825939a728204f",
+                      "isDemo":  true,
+                      "createdAt":  "2026-11-29T00:40:04.7030567+03:00",
+                      "school":  "Atatürk Ortaokulu",
+                      "studentNumber":  "412",
+                      "gradeLevel":  "6. Sınıf"
+                  },
+                  {
+                      "id":  "stu_zeynep",
+                      "role":  "student",
+                      "firstName":  "Zeynep",
+                      "lastName":  "Kaya",
+                      "passwordSalt":  "dc95e688b1a341dd",
+                      "passwordHash":  "2fbcc6d98c89eb7205f0cab5c9aec3b42144bb08a27081f0e7a788a35c737532",
+                      "isDemo":  false,
+                      "createdAt":  "2026-11-29T00:40:04.7030567+03:00",
+                      "school":  "Atatürk Ortaokulu",
+                      "studentNumber":  "105",
+                      "gradeLevel":  "6. Sınıf"
+                  },
+                  {
+                      "id":  "stu_mert",
+                      "role":  "student",
+                      "firstName":  "Mert",
+                      "lastName":  "Demir",
+                      "passwordSalt":  "fbe9d521ed5e4456",
+                      "passwordHash":  "14600ba2e0fd8f8e024dfbe7d9d09786e9010c5b0e608c6cafbeae9f29657e71",
+                      "isDemo":  false,
+                      "createdAt":  "2026-11-29T00:40:04.7030567+03:00",
+                      "school":  "Atatürk Ortaokulu",
+                      "studentNumber":  "518",
+                      "gradeLevel":  "7. Sınıf"
+                  },
+                  {
+                      "id":  "par_ayse",
+                      "role":  "parent",
+                      "firstName":  "Ayşe",
+                      "lastName":  "Yılmaz",
+                      "passwordSalt":  "31350f3dd96a42bd",
+                      "passwordHash":  "a844631c6edd145d146c8f0059a4e74cca6a55366417a844d2b4ea28234c619c",
+                      "isDemo":  true,
+                      "createdAt":  "2026-11-29T00:40:04.7030567+03:00",
+                      "email":  "veli.yilmaz@demo.local"
+                  }
+              ],
+    "sessions":  [
+                     {
+                         "id":  "e04fbaeabc054fc9becd3c39d582cf8c",
+                         "userId":  "stu_elif",
+                         "createdAt":  "2026-11-29T03:13:28.6637527+03:00"
+                     },
+                     {
+                         "id":  "aa21ef6bc11c4294953c8ee4fdfa2706",
+                         "userId":  "stu_elif",
+                         "createdAt":  "2026-11-29T03:18:25.2404703+03:00"
+                     },
+                     {
+                         "id":  "198bb3894b67467cac30b92bba7ba39c",
+                         "userId":  "stu_elif",
+                         "createdAt":  "2026-11-29T03:18:52.4514711+03:00"
+                     },
+                     {
+                         "id":  "226c8f9d5f3244a8b9c76e0336973ebe",
+                         "userId":  "stu_elif",
+                         "createdAt":  "2026-11-29T03:32:11.7046082+03:00"
+                     },
+                     {
+                         "id":  "71b65b08db7f4ab3bf5ac87348ba89bd",
+                         "userId":  "stu_elif",
+                         "createdAt":  "2026-11-29T04:15:59.5075983+03:00"
+                     },
+                     {
+                         "id":  "2acafa89e75345378c2d4504c236b6b4",
+                         "userId":  "stu_elif",
+                         "createdAt":  "2026-11-29T04:52:22.1061870+03:00"
+                     }
+                 ],
+    "parentLinks":  [
+                        {
+                            "id":  "link_demo_1",
+                            "parentId":  "par_ayse",
+                            "studentId":  "stu_elif",
+                            "pairingCode":  "OGR-412-DEMO",
+                            "teacherName":  "Ahmet Öztürk (Demo Öğretmen)",
+                            "linkedAt":  "2026-11-28T10:00:00+03:00"
+                        }
+                    ],
+    "pairingCodes":  [
+                         {
+                             "code":  "OGR-412-DEMO",
+                             "studentId":  "stu_elif",
+                             "teacherName":  "Ahmet Öztürk (Matematik Öğretmeni)",
+                             "used":  true,
+                             "usedByParentId":  "par_ayse",
+                             "usedAt":  "2026-11-28T10:00:00+03:00"
+                         },
+                         {
+                             "code":  "OGR-2026-MERT",
+                             "studentId":  "stu_mert",
+                             "teacherName":  "Ahmet Öztürk (Matematik Öğretmeni)",
+                             "used":  false,
+                             "usedByParentId":  null,
+                             "usedAt":  null
+                         },
+                         {
+                             "code":  "OGR-2026-ELIF",
+                             "studentId":  "stu_elif",
+                             "teacherName":  "Ahmet Öztürk (Matematik Öğretmeni)",
+                             "used":  false,
+                             "usedByParentId":  null,
+                             "usedAt":  null
+                         }
+                     ],
+    "kvkkAcknowledgements":  [
+                                 {
+                                     "id":  "ack_stu_elif",
+                                     "userId":  "stu_elif",
+                                     "role":  "student",
+                                     "noticeVersion":  "taslak-v1.0-ogrenci",
+                                     "presentedAt":  "2026-11-29T00:40:04.7030567+03:00",
+                                     "acknowledged":  true,
+                                     "acknowledgedAt":  "2026-11-29T00:40:04.7030567+03:00"
+                                 },
+                                 {
+                                     "id":  "ack_stu_mert",
+                                     "userId":  "stu_mert",
+                                     "role":  "student",
+                                     "noticeVersion":  "taslak-v1.0-ogrenci",
+                                     "presentedAt":  "2026-11-29T00:40:04.7030567+03:00",
+                                     "acknowledged":  true,
+                                     "acknowledgedAt":  "2026-11-29T00:40:04.7030567+03:00"
+                                 },
+                                 {
+                                     "id":  "ack_par_ayse",
+                                     "userId":  "par_ayse",
+                                     "role":  "parent",
+                                     "noticeVersion":  "taslak-v1.0-veli",
+                                     "presentedAt":  "2026-11-29T00:40:04.7030567+03:00",
+                                     "acknowledged":  true,
+                                     "acknowledgedAt":  "2026-11-29T00:40:04.7030567+03:00"
+                                 }
+                             ],
+    "consentPreferences":  [
+                               {
+                                   "userId":  "stu_elif",
+                                   "aiFeedbackConsent":  true,
+                                   "learningAnalyticsConsent":  true,
+                                   "updatedAt":  "2026-11-29T03:36:01.7971532+03:00"
+                               },
+                               {
+                                   "userId":  "stu_zeynep",
+                                   "aiFeedbackConsent":  false,
+                                   "learningAnalyticsConsent":  false,
+                                   "updatedAt":  "2026-11-29T00:40:04.7030567+03:00"
+                               },
+                               {
+                                   "userId":  "stu_mert",
+                                   "aiFeedbackConsent":  false,
+                                   "learningAnalyticsConsent":  false,
+                                   "updatedAt":  "2026-11-29T00:40:04.7030567+03:00"
+                               },
+                               {
+                                   "userId":  "par_ayse",
+                                   "aiFeedbackConsent":  false,
+                                   "learningAnalyticsConsent":  true,
+                                   "updatedAt":  "2026-11-29T00:40:04.7030567+03:00"
+                               }
+                           ],
+    "schedules":  [
+                      {
+                          "id":  "sch_1",
+                          "studentId":  "stu_elif",
+                          "type":  "school",
+                          "subject":  "Matematik",
+                          "title":  "Matematik (Okul Dersi)",
+                          "dayLabel":  "Bugün",
+                          "timeRange":  "14:00 - 14:40",
+                          "status":  "Tamamlandı"
+                      },
+                      {
+                          "id":  "sch_2",
+                          "studentId":  "stu_elif",
+                          "type":  "study",
+                          "subject":  "Kesirler",
+                          "title":  "Kesirler Çalışma Oturumu (3 Ana Soru)",
+                          "dayLabel":  "Bugün",
+                          "timeRange":  "18:00 - 18:30",
+                          "status":  "Başlamaya Hazır"
+                      },
+                      {
+                          "id":  "sch_3",
+                          "studentId":  "stu_mert",
+                          "type":  "study",
+                          "subject":  "Ondalık Gösterim",
+                          "title":  "Mert Özel Çalışma Oturumu",
+                          "dayLabel":  "Bugün",
+                          "timeRange":  "19:00 - 19:30",
+                          "status":  "Planlandı"
+                      }
+                  ],
+    "notifications":  [
+                          {
+                              "id":  "notif_1",
+                              "studentId":  "stu_elif",
+                              "title":  "Çalışma Oturumu Hatırlatması (Demo bildirimi)",
+                              "message":  "Elif Yılmaz\u0027ın 18:00 Kesirler çalışma oturumu planlandı. Öğrenci zamanında başlamazsa 10. dakikada bu alanda tek seferlik uyarı görünür.",
+                              "createdAt":  "2026-11-28T18:00:00+03:00",
+                              "type":  "info"
+                          },
+                          {
+                              "id":  "notif_2",
+                              "studentId":  "stu_mert",
+                              "title":  "Gizli Öğrenci Bildirimi (Sadece Mert\u0027in velisi görmeli)",
+                              "message":  "Mert Demir\u0027in 19:00 oturumu için örnek bildirim.",
+                              "createdAt":  "2026-11-28T19:00:00+03:00",
+                              "type":  "info"
+                          }
+                      ],
+    "quizResults":  [
+
+                    ],
+    "exams":  [
+                  {
+                      "id":  "exam_ekim",
+                      "studentId":  "stu_elif",
+                      "title":  "Ekim Deneme Sınavı",
+                      "date":  "2026-10-25",
+                      "subjects":  [
+                                       {
+                                           "name":  "Türkçe",
+                                           "classAverageNet":  11.6,
+                                           "topics":  [
+                                                          {
+                                                              "name":  "Sözcükte anlam",
+                                                              "c":  6,
+                                                              "w":  1,
+                                                              "b":  0
+                                                          },
+                                                          {
+                                                              "name":  "Paragraf",
+                                                              "c":  5,
+                                                              "w":  2,
+                                                              "b":  1
+                                                          },
+                                                          {
+                                                              "name":  "Yazım kuralları",
+                                                              "c":  3,
+                                                              "w":  1,
+                                                              "b":  1
+                                                          }
+                                                      ]
+                                       },
+                                       {
+                                           "name":  "Matematik",
+                                           "classAverageNet":  9.9,
+                                           "topics":  [
+                                                          {
+                                                              "name":  "Kesirler",
+                                                              "c":  3,
+                                                              "w":  4,
+                                                              "b":  1
+                                                          },
+                                                          {
+                                                              "name":  "Ondalık gösterim",
+                                                              "c":  4,
+                                                              "w":  2,
+                                                              "b":  0
+                                                          },
+                                                          {
+                                                              "name":  "Oran",
+                                                              "c":  3,
+                                                              "w":  2,
+                                                              "b":  1
+                                                          }
+                                                      ]
+                                       },
+                                       {
+                                           "name":  "Fen Bilimleri",
+                                           "classAverageNet":  11.4,
+                                           "topics":  [
+                                                          {
+                                                              "name":  "Hücre",
+                                                              "c":  5,
+                                                              "w":  2,
+                                                              "b":  0
+                                                          },
+                                                          {
+                                                              "name":  "Kuvvet ve hareket",
+                                                              "c":  4,
+                                                              "w":  2,
+                                                              "b":  1
+                                                          },
+                                                          {
+                                                              "name":  "Madde",
+                                                              "c":  4,
+                                                              "w":  1,
+                                                              "b":  1
+                                                          }
+                                                      ]
+                                       },
+                                       {
+                                           "name":  "Sosyal Bilgiler",
+                                           "classAverageNet":  6.5,
+                                           "topics":  [
+                                                          {
+                                                              "name":  "Biz ve değerlerimiz",
+                                                              "c":  3,
+                                                              "w":  1,
+                                                              "b":  1
+                                                          },
+                                                          {
+                                                              "name":  "Yer ve zaman",
+                                                              "c":  4,
+                                                              "w":  1,
+                                                              "b":  0
+                                                          }
+                                                      ]
+                                       },
+                                       {
+                                           "name":  "İngilizce",
+                                           "classAverageNet":  5.8,
+                                           "topics":  [
+                                                          {
+                                                              "name":  "Vocabulary",
+                                                              "c":  4,
+                                                              "w":  1,
+                                                              "b":  0
+                                                          },
+                                                          {
+                                                              "name":  "Grammar",
+                                                              "c":  3,
+                                                              "w":  1,
+                                                              "b":  1
+                                                          }
+                                                      ]
+                                       },
+                                       {
+                                           "name":  "Din Kültürü",
+                                           "classAverageNet":  7.1,
+                                           "topics":  [
+                                                          {
+                                                              "name":  "İnanç",
+                                                              "c":  4,
+                                                              "w":  1,
+                                                              "b":  0
+                                                          },
+                                                          {
+                                                              "name":  "İbadet",
+                                                              "c":  4,
+                                                              "w":  1,
+                                                              "b":  0
+                                                          }
+                                                      ]
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "exam_kasim",
+                      "studentId":  "stu_elif",
+                      "title":  "Kasım Deneme Sınavı",
+                      "date":  "2026-11-22",
+                      "subjects":  [
+                                       {
+                                           "name":  "Türkçe",
+                                           "classAverageNet":  12.4,
+                                           "topics":  [
+                                                          {
+                                                              "name":  "Sözcükte anlam",
+                                                              "c":  6,
+                                                              "w":  1,
+                                                              "b":  0
+                                                          },
+                                                          {
+                                                              "name":  "Paragraf",
+                                                              "c":  5,
+                                                              "w":  2,
+                                                              "b":  1
+                                                          },
+                                                          {
+                                                              "name":  "Yazım kuralları",
+                                                              "c":  4,
+                                                              "w":  1,
+                                                              "b":  0
+                                                          }
+                                                      ]
+                                       },
+                                       {
+                                           "name":  "Matematik",
+                                           "classAverageNet":  10.8,
+                                           "topics":  [
+                                                          {
+                                                              "name":  "Kesirler",
+                                                              "c":  4,
+                                                              "w":  3,
+                                                              "b":  1
+                                                          },
+                                                          {
+                                                              "name":  "Ondalık gösterim",
+                                                              "c":  5,
+                                                              "w":  1,
+                                                              "b":  0
+                                                          },
+                                                          {
+                                                              "name":  "Oran",
+                                                              "c":  4,
+                                                              "w":  1,
+                                                              "b":  1
+                                                          }
+                                                      ]
+                                       },
+                                       {
+                                           "name":  "Fen Bilimleri",
+                                           "classAverageNet":  12.1,
+                                           "topics":  [
+                                                          {
+                                                              "name":  "Hücre",
+                                                              "c":  6,
+                                                              "w":  1,
+                                                              "b":  0
+                                                          },
+                                                          {
+                                                              "name":  "Kuvvet ve hareket",
+                                                              "c":  4,
+                                                              "w":  2,
+                                                              "b":  1
+                                                          },
+                                                          {
+                                                              "name":  "Madde",
+                                                              "c":  5,
+                                                              "w":  1,
+                                                              "b":  0
+                                                          }
+                                                      ]
+                                       },
+                                       {
+                                           "name":  "Sosyal Bilgiler",
+                                           "classAverageNet":  6.9,
+                                           "topics":  [
+                                                          {
+                                                              "name":  "Biz ve değerlerimiz",
+                                                              "c":  4,
+                                                              "w":  1,
+                                                              "b":  0
+                                                          },
+                                                          {
+                                                              "name":  "Yer ve zaman",
+                                                              "c":  4,
+                                                              "w":  0,
+                                                              "b":  1
+                                                          }
+                                                      ]
+                                       },
+                                       {
+                                           "name":  "İngilizce",
+                                           "classAverageNet":  6.2,
+                                           "topics":  [
+                                                          {
+                                                              "name":  "Vocabulary",
+                                                              "c":  5,
+                                                              "w":  0,
+                                                              "b":  0
+                                                          },
+                                                          {
+                                                              "name":  "Grammar",
+                                                              "c":  3,
+                                                              "w":  2,
+                                                              "b":  0
+                                                          }
+                                                      ]
+                                       },
+                                       {
+                                           "name":  "Din Kültürü",
+                                           "classAverageNet":  7.5,
+                                           "topics":  [
+                                                          {
+                                                              "name":  "İnanç",
+                                                              "c":  5,
+                                                              "w":  0,
+                                                              "b":  0
+                                                          },
+                                                          {
+                                                              "name":  "İbadet",
+                                                              "c":  4,
+                                                              "w":  1,
+                                                              "b":  0
+                                                          }
+                                                      ]
+                                       }
+                                   ]
+                  }
+              ],
+    "mistakes":  [
+                     {
+                         "id":  "mis_1",
+                         "studentId":  "stu_elif",
+                         "subject":  "Matematik",
+                         "topic":  "Kesirler",
+                         "source":  "Kasım Deneme Sınavı",
+                         "daysAgo":  2,
+                         "question":  "3/5 + 1/5 kaçtır?",
+                         "options":  [
+                                         "4/10",
+                                         "4/5",
+                                         "3/25",
+                                         "2/5"
+                                     ],
+                         "studentAnswer":  "4/10",
+                         "correctAnswer":  "4/5",
+                         "misconception":  "Paydaları da topladın. Paydalar eşitse payda aynı kalır, yalnızca paylar toplanır.",
+                         "explanation":  "Paydalar eşit (5). Payları topla: 3 + 1 = 4. Sonuç 4/5.",
+                         "similar":  {
+                                         "question":  "2/7 + 3/7 kaçtır?",
+                                         "options":  [
+                                                         "5/14",
+                                                         "5/7",
+                                                         "6/7",
+                                                         "1/7"
+                                                     ],
+                                         "correctAnswer":  "5/7",
+                                         "hint":  "Payda aynı kalır, yalnızca payları topla."
+                                     },
+                         "status":  "learned",
+                         "attempts":  1,
+                         "learnedAt":  "2026-11-29T03:20:19.6904486+03:00",
+                         "date":  "2026-11-27T17:00:00.0000000+03:00"
+                     },
+                     {
+                         "id":  "mis_2",
+                         "studentId":  "stu_elif",
+                         "subject":  "Matematik",
+                         "topic":  "Kesirler",
+                         "source":  "Kasım Deneme Sınavı",
+                         "daysAgo":  2,
+                         "question":  "Hangisi 2/3 kesrine denktir?",
+                         "options":  [
+                                         "4/6",
+                                         "3/4",
+                                         "2/6",
+                                         "4/3"
+                                     ],
+                         "studentAnswer":  "2/6",
+                         "correctAnswer":  "4/6",
+                         "misconception":  "Yalnızca paydayı genişlettin. Denk kesirde pay ve payda aynı sayıyla çarpılır.",
+                         "explanation":  "2/3 kesrinin payını ve paydasını 2 ile çarp: 4/6.",
+                         "similar":  {
+                                         "question":  "Hangisi 3/4 kesrine denktir?",
+                                         "options":  [
+                                                         "6/8",
+                                                         "3/8",
+                                                         "6/4",
+                                                         "4/3"
+                                                     ],
+                                         "correctAnswer":  "6/8",
+                                         "hint":  "Payı da paydayı da 2 ile çarp."
+                                     },
+                         "status":  "open",
+                         "attempts":  1,
+                         "learnedAt":  null,
+                         "date":  "2026-11-27T17:00:00.0000000+03:00"
+                     },
+                     {
+                         "id":  "mis_3",
+                         "studentId":  "stu_elif",
+                         "subject":  "Matematik",
+                         "topic":  "Oran",
+                         "source":  "Kasım Deneme Sınavı",
+                         "daysAgo":  2,
+                         "question":  "Bir sınıfta 12 kız, 18 erkek öğrenci var. Kızların erkeklere oranı nedir?",
+                         "options":  [
+                                         "2/3",
+                                         "3/2",
+                                         "12/30",
+                                         "3/5"
+                                     ],
+                         "studentAnswer":  "3/2",
+                         "correctAnswer":  "2/3",
+                         "misconception":  "Oranı ters yazdın. \"Kızların erkeklere oranı\" kız sayısı bölü erkek sayısı demektir.",
+                         "explanation":  "12/18 oranını 6 ile sadeleştir: 2/3.",
+                         "similar":  {
+                                         "question":  "Bir kutuda 8 kalem, 12 silgi var. Kalemlerin silgilere oranı nedir?",
+                                         "options":  [
+                                                         "2/3",
+                                                         "3/2",
+                                                         "8/20",
+                                                         "3/5"
+                                                     ],
+                                         "correctAnswer":  "2/3",
+                                         "hint":  "Önce söylenen pay, sonra söylenen payda olur."
+                                     },
+                         "status":  "open",
+                         "attempts":  1,
+                         "learnedAt":  null,
+                         "date":  "2026-11-27T17:00:00.0000000+03:00"
+                     },
+                     {
+                         "id":  "mis_4",
+                         "studentId":  "stu_elif",
+                         "subject":  "Türkçe",
+                         "topic":  "Paragraf",
+                         "source":  "Kasım Deneme Sınavı",
+                         "daysAgo":  3,
+                         "question":  "\"Kitap okumak, insanın dünyasını genişletir.\" cümlesinde anlatılmak istenen nedir?",
+                         "options":  [
+                                         "Kitaplar pahalıdır",
+                                         "Okumak bakış açısını zenginleştirir",
+                                         "İnsanlar çok seyahat etmelidir",
+                                         "Dünya çok büyüktür"
+                                     ],
+                         "studentAnswer":  "Dünya çok büyüktür",
+                         "correctAnswer":  "Okumak bakış açısını zenginleştirir",
+                         "misconception":  "Cümleyi gerçek anlamıyla okudun. \"Dünyasını genişletir\" burada mecaz anlamda kullanılmış.",
+                         "explanation":  "Kitap okuyan kişi yeni fikirler öğrenir; düşünce dünyası genişler.",
+                         "similar":  {
+                                         "question":  "\"Bilgi, karanlıkta yanan bir lambadır.\" cümlesinde anlatılmak istenen nedir?",
+                                         "options":  [
+                                                         "Lambalar bilgi verir",
+                                                         "Bilgi insana yol gösterir",
+                                                         "Karanlıkta okumak zordur",
+                                                         "Elektrik önemlidir"
+                                                     ],
+                                         "correctAnswer":  "Bilgi insana yol gösterir",
+                                         "hint":  "Lamba burada neyi temsil ediyor olabilir?"
+                                     },
+                         "status":  "open",
+                         "attempts":  0,
+                         "learnedAt":  null,
+                         "date":  "2026-11-26T17:00:00.0000000+03:00"
+                     },
+                     {
+                         "id":  "mis_5",
+                         "studentId":  "stu_elif",
+                         "subject":  "Fen Bilimleri",
+                         "topic":  "Kuvvet ve hareket",
+                         "source":  "Kasım Deneme Sınavı",
+                         "daysAgo":  4,
+                         "question":  "Sürtünme kuvveti bir cismin hareketini nasıl etkiler?",
+                         "options":  [
+                                         "Hareketi her zaman hızlandırır",
+                                         "Harekete zıt yönde etki eder",
+                                         "Hareket yönünde etki eder",
+                                         "Hareketi hiç etkilemez"
+                                     ],
+                         "studentAnswer":  "Hareket yönünde etki eder",
+                         "correctAnswer":  "Harekete zıt yönde etki eder",
+                         "misconception":  "Sürtünmenin yönünü karıştırdın. Sürtünme her zaman harekete karşı koyar.",
+                         "explanation":  "Sürtünme, yüzeyler arasında harekete karşı oluşan kuvvettir; cismi yavaşlatır.",
+                         "similar":  {
+                                         "question":  "Buz üzerinde kayan bir taş neden sonunda durur?",
+                                         "options":  [
+                                                         "Yer çekimi onu ileri iter",
+                                                         "Sürtünme hareketine karşı koyar",
+                                                         "Taşın enerjisi artar",
+                                                         "Hava onu hızlandırır"
+                                                     ],
+                                         "correctAnswer":  "Sürtünme hareketine karşı koyar",
+                                         "hint":  "Taşı yavaşlatan kuvvet hangi yöne etki eder?"
+                                     },
+                         "status":  "open",
+                         "attempts":  0,
+                         "learnedAt":  null,
+                         "date":  "2026-11-25T17:00:00.0000000+03:00"
+                     },
+                     {
+                         "id":  "mis_6",
+                         "studentId":  "stu_elif",
+                         "subject":  "İngilizce",
+                         "topic":  "Grammar",
+                         "source":  "Kasım Deneme Sınavı",
+                         "daysAgo":  5,
+                         "question":  "She ___ to school every day.",
+                         "options":  [
+                                         "go",
+                                         "goes",
+                                         "going",
+                                         "gone"
+                                     ],
+                         "studentAnswer":  "go",
+                         "correctAnswer":  "goes",
+                         "misconception":  "He, she ve it ile geniş zamanda fiile -s ya da -es eklenir.",
+                         "explanation":  "Özne \"she\" olduğu için fiil \"goes\" olur.",
+                         "similar":  {
+                                         "question":  "My brother ___ football on Sundays.",
+                                         "options":  [
+                                                         "play",
+                                                         "plays",
+                                                         "playing",
+                                                         "played"
+                                                     ],
+                                         "correctAnswer":  "plays",
+                                         "hint":  "\"My brother\" yerine \"he\" diyebilirsin."
+                                     },
+                         "status":  "open",
+                         "attempts":  0,
+                         "learnedAt":  null,
+                         "date":  "2026-11-24T17:00:00.0000000+03:00"
+                     },
+                     {
+                         "id":  "mis_7",
+                         "studentId":  "stu_elif",
+                         "subject":  "Fen Bilimleri",
+                         "topic":  "Kuvvet ve hareket",
+                         "source":  "Ekim Deneme Sınavı",
+                         "daysAgo":  6,
+                         "question":  "Kuvvetin birimi nedir?",
+                         "options":  [
+                                         "Kilogram",
+                                         "Newton",
+                                         "Metre",
+                                         "Litre"
+                                     ],
+                         "studentAnswer":  "Kilogram",
+                         "correctAnswer":  "Newton",
+                         "misconception":  "Kütle ile kuvveti karıştırdın. Kilogram kütlenin birimidir.",
+                         "explanation":  "Kuvvet dinamometre ile ölçülür ve birimi Newton\u0027dur (N).",
+                         "similar":  {
+                                         "question":  "Dinamometre neyi ölçer?",
+                                         "options":  [
+                                                         "Kütle",
+                                                         "Kuvvet",
+                                                         "Sıcaklık",
+                                                         "Hacim"
+                                                     ],
+                                         "correctAnswer":  "Kuvvet",
+                                         "hint":  "Dinamometrenin birimi Newton\u0027dur."
+                                     },
+                         "status":  "learned",
+                         "attempts":  1,
+                         "learnedDaysAgo":  3,
+                         "date":  "2026-11-23T17:00:00.0000000+03:00",
+                         "learnedAt":  "2026-11-26T18:00:00.0000000+03:00"
+                     }
+                 ],
+    "focusSettings":  [
+                          {
+                              "studentId":  "stu_elif",
+                              "focusMinutes":  25,
+                              "breakMinutes":  5
+                          }
+                      ],
+    "focusSessions":  [
+                          {
+                              "id":  "fs_1",
+                              "studentId":  "stu_elif",
+                              "daysAgo":  0,
+                              "minutes":  25,
+                              "completed":  true,
+                              "leftCount":  0,
+                              "subject":  "Matematik",
+                              "date":  "2026-11-29T17:00:00.0000000+03:00"
+                          },
+                          {
+                              "id":  "fs_2",
+                              "studentId":  "stu_elif",
+                              "daysAgo":  1,
+                              "minutes":  25,
+                              "completed":  true,
+                              "leftCount":  1,
+                              "subject":  "Türkçe",
+                              "date":  "2026-11-28T17:00:00.0000000+03:00"
+                          },
+                          {
+                              "id":  "fs_3",
+                              "studentId":  "stu_elif",
+                              "daysAgo":  1,
+                              "minutes":  20,
+                              "completed":  true,
+                              "leftCount":  0,
+                              "subject":  "Matematik",
+                              "date":  "2026-11-28T17:00:00.0000000+03:00"
+                          },
+                          {
+                              "id":  "fs_4",
+                              "studentId":  "stu_elif",
+                              "daysAgo":  2,
+                              "minutes":  25,
+                              "completed":  true,
+                              "leftCount":  2,
+                              "subject":  "Fen Bilimleri",
+                              "date":  "2026-11-27T17:00:00.0000000+03:00"
+                          },
+                          {
+                              "id":  "fs_5",
+                              "studentId":  "stu_elif",
+                              "daysAgo":  3,
+                              "minutes":  15,
+                              "completed":  false,
+                              "leftCount":  3,
+                              "subject":  "Matematik",
+                              "date":  "2026-11-26T17:00:00.0000000+03:00"
+                          },
+                          {
+                              "id":  "fs_6",
+                              "studentId":  "stu_elif",
+                              "daysAgo":  4,
+                              "minutes":  25,
+                              "completed":  true,
+                              "leftCount":  0,
+                              "subject":  "İngilizce",
+                              "date":  "2026-11-25T17:00:00.0000000+03:00"
+                          },
+                          {
+                              "id":  "fs_7",
+                              "studentId":  "stu_elif",
+                              "daysAgo":  6,
+                              "minutes":  25,
+                              "completed":  true,
+                              "leftCount":  1,
+                              "subject":  "Matematik",
+                              "date":  "2026-11-23T17:00:00.0000000+03:00"
+                          }
+                      ],
+    "appPolicies":  [
+                        {
+                            "studentId":  "stu_elif",
+                            "allowedApps":  [
+                                                "calculator",
+                                                "notes",
+                                                "dictionary",
+                                                "mistakes"
+                                            ]
+                        }
+                    ],
+    "reviewLog":  [
+                      {
+                          "id":  "rv_1",
+                          "studentId":  "stu_elif",
+                          "mistakeId":  "mis_7",
+                          "daysAgo":  3,
+                          "correct":  true,
+                          "date":  "2026-11-26T17:00:00.0000000+03:00"
+                      },
+                      {
+                          "id":  "rv_6e5dc20e",
+                          "studentId":  "stu_elif",
+                          "mistakeId":  "mis_1",
+                          "date":  "2026-11-29T03:20:19.6904486+03:00",
+                          "correct":  true
+                      },
+                      {
+                          "id":  "rv_4415f477",
+                          "studentId":  "stu_elif",
+                          "mistakeId":  "mis_2",
+                          "date":  "2026-11-29T03:20:21.5948711+03:00",
+                          "correct":  false
+                      },
+                      {
+                          "id":  "rv_d478e306",
+                          "studentId":  "stu_elif",
+                          "mistakeId":  "mis_3",
+                          "date":  "2026-11-29T03:20:26.8963182+03:00",
+                          "correct":  false
+                      }
+                  ],
+    "studyStarts":  [
+
+                    ],
+    "aiUsage":  [
+
+                ]
+}

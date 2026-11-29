@@ -1,0 +1,35 @@
+# Render Blueprint: Render panelinde "New > Blueprint" ile bu dosyadan servis oluşturulabilir.
+# Seçilen plan: Free (ücretsiz). Kalıcı disk yoktur: servis yeniden başladığında, uyuduğunda
+# (15 dakika trafik yoksa) ve her yeni yayında kayıtlar seed.json'daki demo hâline döner.
+# Kalıcı kayıt için: plan değerini 0.5c-512mb (Starter, aylık 7 USD) yapıp disk bölümünü ekleyin
+# (1 GB disk aylık 0,25 USD). Ayrıntılar: YAYINLAMA.md
+services:
+  - type: web
+    name: stawa
+    runtime: docker
+    rootDir: yanlisima-gore-quiz
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    region: frankfurt
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: GROQ_API_KEY
+        sync: false          # Değeri Render panelinde siz girersiniz; dosyaya yazılmaz
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-20b
+      - key: AI_PROVIDER
+        value: groq
+      - key: AI_RATE_LIMIT
+        value: "20"
+      - key: AI_RATE_WINDOW_SECONDS
+        value: "600"
+      - key: STAWA_SECURE_COOKIE
+        value: "1"
+    # Kalıcı disk (yalnızca ücretli planda):
+    # disk:
+    #   name: stawa-data
+    #   mountPath: /app/storage
+    #   sizeGB: 1

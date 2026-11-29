@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil ve Ayarlar — Stawa</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/" class="brand" aria-label="Stawa ana sayfa">
+        <svg class="brand-star" viewBox="0 0 1622 1510" aria-hidden="true"><polygon fill="#A9CBEB" points="811,0 997,575 1598,575 1113,930 1298,1502 811,1150 325,1502 510,930 24,575 626,575"/></svg>
+        <span class="brand-word">stawa</span>
+        <span class="brand-pill">Profil</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/" class="nav-btn" id="back-panel-link">Panele dön</a>
+        <button type="button" class="nav-btn" id="logout-btn">Çıkış yap</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container narrow">
+    <div class="page-intro">
+      <h1 id="profile-name">Hesabım</h1>
+      <p id="profile-details">Yükleniyor...</p>
+    </div>
+
+    <section class="card">
+      <h2>İsteğe bağlı izinler</h2>
+      <p class="lead">Her iznin hangi veriyi hangi amaçla kullandığı yazıyor. İstediğin zaman değiştirebilirsin.</p>
+      <div id="pref-alert" class="alert hidden" role="status"></div>
+      <form id="preferences-form">
+        <div id="profile-consents-container"></div>
+        <button type="submit" class="btn btn-primary" id="save-preferences-btn">Tercihlerimi kaydet</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap; margin-bottom:10px;">
+        <h2 style="margin:0;">KVKK onay kayıtları</h2>
+        <a href="/kvkk" target="_blank" rel="noopener" class="text-link">Metni aç</a>
+      </div>
+      <div id="kvkk-history-container">Yükleniyor...</div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+  <script src="/reminders.js"></script>
+</body>
+</html>

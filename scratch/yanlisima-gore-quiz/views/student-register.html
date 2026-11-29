@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Öğrenci Kaydı — Stawa</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/" class="brand" aria-label="Stawa ana sayfa">
+        <svg class="brand-star" viewBox="0 0 1622 1510" aria-hidden="true"><polygon fill="#A9CBEB" points="811,0 997,575 1598,575 1113,930 1298,1502 811,1150 325,1502 510,930 24,575 626,575"/></svg>
+        <span class="brand-word">stawa</span>
+        <span class="brand-pill">Öğrenci</span>
+      </a>
+      <nav class="nav-links">
+        <a href="/ogrenci-giris" class="nav-btn">Giriş yap</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container narrow">
+    <div class="page-intro">
+      <h1>Hesabını oluştur</h1>
+      <p>Birkaç bilgi yeter. Kayıttan önce KVKK aydınlatma metnini okuyabilirsin.</p>
+    </div>
+
+    <section class="card">
+      <div id="form-alert" class="alert error hidden" role="alert"></div>
+
+      <form id="student-register-form">
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="firstName">Ad</label>
+            <input type="text" id="firstName" name="firstName" autocomplete="given-name" required>
+          </div>
+          <div class="form-group">
+            <label for="lastName">Soyad</label>
+            <input type="text" id="lastName" name="lastName" autocomplete="family-name" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="school">Okul</label>
+          <input type="text" id="school" name="school" placeholder="Örn. Atatürk Ortaokulu" autocomplete="organization" required>
+        </div>
+
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="studentNumber">Öğrenci numarası</label>
+            <input type="text" id="studentNumber" name="studentNumber" inputmode="numeric" required>
+          </div>
+          <div class="form-group">
+            <label for="gradeLevel">Sınıf</label>
+            <select id="gradeLevel" name="gradeLevel" required>
+              <option value="">Seç</option>
+              <option value="5. Sınıf">5. sınıf</option>
+              <option value="6. Sınıf">6. sınıf</option>
+              <option value="7. Sınıf">7. sınıf</option>
+              <option value="8. Sınıf">8. sınıf</option>
+              <option value="9. Sınıf">9. sınıf (lise)</option>
+              <option value="10. Sınıf">10. sınıf (lise)</option>
+              <option value="11. Sınıf">11. sınıf (lise)</option>
+              <option value="12. Sınıf">12. sınıf (lise)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Parola</label>
+          <input type="password" id="password" name="password" minlength="4" placeholder="En az 4 karakter" autocomplete="new-password" required>
+        </div>
+
+        <div class="section-label">Kişisel verilerin</div>
+        <p class="lead" style="margin-bottom:12px;">
+          Verilerinin nasıl kullanıldığını
+          <button type="button" class="text-link" data-open-kvkk="student" id="open-kvkk-student">aydınlatma metninde</button>
+          okuyabilirsin.
+        </p>
+
+        <label class="checkbox-card" for="kvkkAccepted">
+          <input type="checkbox" id="kvkkAccepted" name="kvkkAccepted">
+          <span>
+            <span class="checkbox-title">KVKK aydınlatma metnini okudum ve anladım</span>
+            <span class="checkbox-desc">Zorunlu. Metnin sana gösterildiği zaman, sürümü ve onayın kaydedilir.</span>
+          </span>
+        </label>
+
+        <div class="section-label">İsteğe bağlı izinler</div>
+        <div id="consent-options-container"></div>
+
+        <button type="submit" class="btn btn-primary" id="student-register-submit">Hesabımı oluştur</button>
+      </form>
+
+      <div class="links-row">
+        <a href="/ogrenci-giris" class="text-link">Zaten hesabım var</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="kvkk-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="kvkk-modal-title">
+    <div class="modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:12px;">
+        <span class="badge draft">Taslak metin</span>
+        <button type="button" class="btn btn-outline btn-small" id="close-kvkk-modal">Kapat</button>
+      </div>
+      <h2 id="kvkk-modal-title">KVKK Aydınlatma Metni</h2>
+      <div id="kvkk-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
